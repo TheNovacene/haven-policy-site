@@ -4,7 +4,7 @@ short_id: "DPCPP"
 slug: "data-protection-uk-gdpr-confidentiality-and-privacy-policy"
 version: "10.26"
 status: "live"
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-20
 next_review: 2027-10-01
 review_cycle: "annual"
 owner_role: "Data Protection Officer"
@@ -16,6 +16,9 @@ sign_off_record:
   - version: "10.26"
     date: 2026-10-20
     approver_role: "Proprietor"
+  - version: "10.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - data-protection
   - privacy
@@ -42,9 +45,9 @@ related_policies:
   - "[[Privacy Notices v10.26]]"
 source_file: "Data Protection, Confidentiality & Privacy Policy v10.25.md"
 ingested: 2026-10-19
-notes: "Wording correction 25 November 2026, at the Proprietor's request: states that all live sessions are recorded, consistent with the Child Protection and Safeguarding Policy and the DPIA. Version unchanged. Earlier note: Annual review (was due 2026-10-01). Title now includes 'UK GDPR' so that requests for 'your GDPR policy' map to one document. Changes: Data (Use and Access) Act 2025 added (data protection complaints route in force 19 June 2026; SAR timing and 'stop the clock' and recognised legitimate interests in force 5 February 2026); controller position corrected to match the DPIA and Cross-Tenant Sharing Design Note (AGN is controller; commissioning LAs and schools are separate controllers, not The Haven's controllers); processors named; Article 9 condition for health and SEND data stated; Pencil Spaces outage line and duplicate Google Classroom line removed; Freedom of Information Act and Pupil Information Regulations removed (they apply to public authorities and maintained schools, not to The Haven); information-sharing advice updated to the 2024 edition; lesson recording wording aligned to the Lesson Recording - Operational Controls; Tactiq retirement recorded. Old filename slug will change, so update any links to the old page after publishing. Signed off by the Proprietor 20 October 2026."
+notes: "Wording correction 25 November 2026, at the Proprietor's request: states that all live sessions are recorded, consistent with the Child Protection and Safeguarding Policy and the DPIA. Version unchanged. Earlier note: Annual review (was due 2026-10-01). Title now includes 'UK GDPR' so that requests for 'your GDPR policy' map to one document. Changes: Data (Use and Access) Act 2025 added (data protection complaints route in force 19 June 2026; SAR timing and 'stop the clock' and recognised legitimate interests in force 5 February 2026); controller position corrected to match the DPIA and Cross-Tenant Sharing Design Note (AGN is controller; commissioning LAs and schools are separate controllers, not The Haven's controllers); processors named; Article 9 condition for health and SEND data stated; Pencil Spaces outage line and duplicate Google Classroom line removed; Freedom of Information Act and Pupil Information Regulations removed (they apply to public authorities and maintained schools, not to The Haven); information-sharing advice updated to the 2024 edition; lesson recording wording aligned to the Lesson Recording - Operational Controls; Tactiq retirement recorded. Old filename slug will change, so update any links to the old page after publishing. Signed off by the Proprietor 20 October 2026. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Reviewed; no change to the text."
 ---
-**Date:** October 2026
+**Date:** December 2026
 **Review Date:** October 2027
 **Coordinator:** Data Protection Officer (DPO)
 **Nominated Governor:** the Co-Chair of Governors

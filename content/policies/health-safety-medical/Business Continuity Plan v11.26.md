@@ -4,7 +4,7 @@ short_id: "BCP"
 slug: "business-continuity-plan"
 version: "11.26"
 status: "live"
-last_reviewed: 2026-11-10
+last_reviewed: 2026-12-20
 next_review: 2027-11-01
 review_cycle: "annual"
 owner_role: "Head and Designated Safeguarding Lead"
@@ -19,6 +19,9 @@ sign_off_record:
   - version: "11.26"
     date: 2026-11-10
     approver_role: "Proprietor"
+  - version: "11.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - business-continuity
 compliance:
@@ -37,9 +40,9 @@ related_policies:
   - "[[Covid-19 Procedures and Arrangements v05.26]]"
 source_file: "The_Haven_Business_Continuity_Plan_v2_0_DRAFT_Nov_2026 (Google Doc)"
 ingested: 2026-11-10
-notes: "Wording correction 25 November 2026, at the Proprietor's request: the data protection role is titled Data Protection Officer consistently and is recorded as held by the Proprietor. No change to procedure; version unchanged. Earlier note: Full rewrite, November 2026, replacing v01.26. Drafted as v2.0 and published as v11.26 to match the site's version numbering, at the Proprietor's instruction. Moved from a two-scenario plan to an operational format with recovery objectives, a risk register, scenario responses, a systems register and a testing schedule, following feedback from a local authority framework evaluation. Postholder names in the source document replaced with role titles, in line with the Proprietor's decision of 16 August 2026 that the public site publishes roles, not names. Section 5.9 laid out as two bullets to match the other scenarios; wording unchanged. Approval confirmed by the Proprietor 10 November 2026."
+notes: "Wording correction 25 November 2026, at the Proprietor's request: the data protection role is titled Data Protection Officer consistently and is recorded as held by the Proprietor. No change to procedure; version unchanged. Earlier note: Full rewrite, November 2026, replacing v01.26. Drafted as v2.0 and published as v11.26 to match the site's version numbering, at the Proprietor's instruction. Moved from a two-scenario plan to an operational format with recovery objectives, a risk register, scenario responses, a systems register and a testing schedule, following feedback from a local authority framework evaluation. Postholder names in the source document replaced with role titles, in line with the Proprietor's decision of 16 August 2026 that the public site publishes roles, not names. Section 5.9 laid out as two bullets to match the other scenarios; wording unchanged. Approval confirmed by the Proprietor 10 November 2026. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: section 5.8a, infection prevention and control and public health incidents."
 ---
-**Date:** November 2026  
+**Date:** December 2026  
 **Review Date:** November 2027 (six-monthly review by the Leadership Team; full review annually and after any activation)  
 **Coordinator:** the Head and Designated Safeguarding Lead  
 **Nominated Governor:** the Health and Safety Governor  
@@ -188,6 +191,16 @@ Likelihood and impact are scored High, Medium or Low. The scenarios scored highe
 ### 5.8 Widespread illness or national emergency
 
 - **Response:** The Haven is remote by design and continues to teach. If several educators are ill at once, the Head replaces the academic timetable with a reduced welfare-first timetable (daily community check-in, one core lesson a day, mentoring) and tells families and commissioners what to expect. Staff wellbeing sessions are offered and lower-priority work is paused.
+
+### 5.8a Infection prevention and control and public health incidents
+
+- **Why the risk is low:** The Haven is remote by design. Learners and staff work from their own homes, there are no shared premises and no transport, so The Haven is not a route of transmission and teaching continues through an outbreak.
+- **Staff who are unwell:** staff who are too unwell to teach do not teach; cover follows section 5.2. Staff with an infectious illness do not attend any in-person event.
+- **Learners who are unwell:** learners are not expected to attend lessons when ill. Absence is recorded with the correct code, recorded lessons are available to catch up, and a known adult checks in on a learner who is absent for more than a few days.
+- **In-person events:** these are rare (for example an open day or a meeting). Each is risk-assessed under the Off-site Visits Policy and follows current UK Health Security Agency guidance on hygiene, ventilation and staying away when unwell. In a local outbreak or national public health incident the event is postponed or moved online.
+- **Public health incident or national emergency:** The Haven follows the directions of the Government, the UK Health Security Agency and the relevant Director of Public Health, and tells families and commissioners within 24 hours what, if anything, changes. If several educators are ill at once, the reduced welfare-first timetable in section 5.8 applies.
+- **Safeguarding is maintained throughout:** the DSL or a Deputy DSL remains contactable, attendance is still recorded and followed up, and welfare contact with every learner continues, because learners at home are less visible to other services during a public health incident.
+- **Related document:** Covid-19 Procedures and Arrangements v05.26.
 
 ### 5.9 Examination disruption
 

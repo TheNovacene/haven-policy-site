@@ -43,7 +43,7 @@ related_policies:
   - "[[Responsible Use of AI Policy v10.26]]"
   - "[[Data Protection (UK GDPR), Confidentiality & Privacy Policy v10.26]]"
   - "[[Lone Working Policy v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
 source_file: "Staff Conduct Policy v10.25.md"
 ingested: 2026-10-27
 notes: "Wording correction 25 November 2026, at the Proprietor's request: the data protection role is titled Data Protection Officer consistently and is recorded as held by the Proprietor. No change to procedure; version unchanged. Earlier note: Version 10.26, 27 October 2026, at the Proprietor's request (tender review). Review date rolled from October 2026 to October 2027. The Proprietor confirmed on 27 October 2026 that no substantive changes are needed for KCSIE 2026 beyond those recorded here, which closes the outstanding-review note added in August 2026. Previous version archived."
@@ -211,7 +211,7 @@ Staff must familiarise themselves with and follow these related policies at all 
 
   - **Staff Conduct and Low-Level Concerns Guidance**  
 
-  - **[[Prevent Duty Policy v10.26]]**
+  - **[[Prevent Duty Policy v12.26]]**
 
 ## Section 5: Accountability and Review
 This addendum forms part of the contractual obligations of all Haven staff and is subject to annual review or earlier if statutory or local authority guidance changes.  

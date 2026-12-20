@@ -37,7 +37,7 @@ related_policies:
   - "[[Teaching & Learning Policy v10.25]]"
   - "[[Examinations Policy v10.26]]"
   - "[[Behaviour and Regulation Policy v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
   - "[[SEND Policy v01.26]]"
   - "[[Navigating the Digital Age of Consent_ A Guide for Parents at The Haven v10.25]]"
 source_file: "Responsible Use of AI Policy v10.26.docx"
@@ -400,7 +400,7 @@ This policy will be reviewed annually by the DSL, DPO, and digital learning lead
 
 ● [[Examinations Policy v10.26]]
 
-● [[Prevent Duty Policy v10.26]]
+● [[Prevent Duty Policy v12.26]]
 
 ● Digital Consent Guidance for Families
 

@@ -5,7 +5,7 @@ slug: "continuing-professional-development-cpd-policy"
 subtitle: "How staff at The Haven keep learning"
 version: "08.26"
 status: "live"
-last_reviewed: 2026-08-16
+last_reviewed: 2026-12-20
 next_review: 2027-08-16
 review_cycle: "annual"
 owner_role: "Head"
@@ -14,6 +14,9 @@ sign_off_record:
   - version: "08.26"
     date: 2026-08-16
     approver_role: "Proprietor"
+  - version: "08.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - hr
   - staff-development
@@ -29,13 +32,13 @@ related_policies:
   - "[[Teaching & Learning Policy (2025/26)]]"
 source_file: ""
 ingested: 2026-08-16
-notes: "Placed in hr-staff-conduct alongside the staff-development family (Staff Induction lives here). Could also fit curriculum-teaching-quality as a teaching-quality matter — HR wins because the policy is primarily about staff entitlement and obligation, and the placement principle is staff-focused policies go to HR."
+notes: "Placed in hr-staff-conduct alongside the staff-development family (Staff Induction lives here). Could also fit curriculum-teaching-quality as a teaching-quality matter — HR wins because the policy is primarily about staff entitlement and obligation, and the placement principle is staff-focused policies go to HR. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: section 8a, supervision arrangements and records."
 ---
 # Continuing Professional Development (CPD) Policy
 
 > [!info]
-> **Status:** live (signed off 16 August 2026) · **Version:** 08.26 · **Last reviewed:** 2026-08-16 · **Next review:** 2027-08-16
-> **Owner:** Head · **Approved by:** Proprietor
+> **Status:** live (approved by the Board of Trustees, December 2026) · **Version:** 08.26 · **Last reviewed:** 2026-12-20 · **Next review:** 2027-08-16
+> **Owner:** Head · **Approved by:** Board of Trustees of Autistic Girls Network
 
 ## 1. Purpose
 
@@ -97,6 +100,31 @@ The Head plans the annual CPD cycle from four sources: statutory requirements an
 The Head maintains the CPD and training register, which records statutory training and renewal dates, CPD undertaken, and certificates where issued. Staff keep their own records of professional learning and bring them to appraisal.
 
 Evaluation asks a simple question: what changed in practice? CPD is followed up in supervision and appraisal, and significant whole-team CPD is evaluated for its effect on practice and, where visible, on learner experience and outcomes. Evaluation findings feed the next cycle.
+
+## 8a. Supervision
+
+Supervision gives every member of staff protected time with their line manager to reflect on their practice, their learners and their own wellbeing. It is separate from appraisal.
+
+**Arrangements**
+
+- Every member of staff who works with learners, including self-employed educators, has a one-to-one supervision meeting with their line manager at least once a term. The Head supervises educators; the Proprietor supervises the Head.
+- New staff have supervision established as a regular pattern during induction, with more frequent meetings during the six-month probation.
+- The Designated Safeguarding Lead and Deputy DSLs are supervised under the DSL Supervision Procedure (version 12.26, approved by trustees on 9 December 2026): peer case reflection every half term, supervision with the Safeguarding Governor every term, and independent supervision on request and after serious cases.
+- Additional reflective supervision is offered after any safeguarding disclosure, incident or distressing session, as set out in the Lone Working Policy.
+
+**What supervision covers**
+
+- Staff wellbeing and workload.
+- Each learner the member of staff works with, including any safeguarding or welfare concerns.
+- Practice, including feedback from quality assurance and lesson visits.
+- Training completed and training needed, with the individual development plan updated.
+
+**Records**
+
+- The supervisor makes a written record of each meeting: the date, the matters discussed, the actions agreed, who is responsible and by when. Both parties agree the record.
+- Records are kept confidentially in the member of staff's file, with access limited to the supervisor, the Head and the Proprietor. Any safeguarding concern raised in supervision is also recorded in the safeguarding record.
+- The Head keeps a supervision register showing the date of each person's last and next supervision, and reports completion to governors every term.
+- The register, and evidence that supervision takes place, can be shown to commissioners at monitoring visits and meetings. The content of individual records remains confidential.
 
 ## 9. Monitoring and governance
 

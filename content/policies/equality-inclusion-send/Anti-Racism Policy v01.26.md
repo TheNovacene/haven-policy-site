@@ -32,7 +32,7 @@ related_policies:
   - "[[Behaviour and Regulation Policy v10.26]]"
   - "[[Staff Conduct Policy v10.26]]"
   - "[[RSHE Policy v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
 source_file: "Anti-Racism Policy v01.26.docx"
 ingested: 2026-04-29
 notes: "Header correction 25 November 2026: the Date, Review Date and Version shown at the top of the policy now match the recorded review (properties above). No change to the policy text. Earlier note: KCSIE citation-currency check 26 August 2026: this policy cites the 2026 edition but was last substantively reviewed on 2026-04-29, before KCSIE 2026 was published on 7 July 2026. The citation has not been altered; the substantive review against KCSIE 2026 is outstanding and is scheduled for the next review date. Recorded so the gap is visible rather than implied."

@@ -5,7 +5,7 @@ slug: "carbon-reduction-plan"
 subtitle: "Published in line with Procurement Policy Note 06/21"
 version: "05.26"
 status: "live"
-last_reviewed: 2026-05-21
+last_reviewed: 2026-12-20
 next_review: 2027-05-21
 review_cycle: "annual"
 owner_role: "Proprietor"
@@ -14,6 +14,9 @@ sign_off_record:
   - version: "05.26"
     date: 2026-04-29
     approver_role: "Proprietor + Governing Body"
+  - version: "05.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - "governance"
   - "sustainability"
@@ -23,13 +26,13 @@ applies_to: ["haven"]
 related_policies: []
 source_file: "Carbon Reduction Plan.docx"
 ingested: 2026-05-21
-notes: ""
+notes: "December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Reviewed; no change to the text."
 ---
 # Carbon Reduction Plan
 
 > [!info]
-> **Status:** live (signed off 29 April 2026) · **Version:** 05.26 · **Last reviewed:** 2026-05-21 · **Next review:** 2027-05-21
-> **Owner:** Proprietor · **Approved by:** Proprietor + Governing Body
+> **Status:** live (approved by the Board of Trustees, December 2026) · **Version:** 05.26 · **Last reviewed:** 2026-12-20 · **Next review:** 2027-05-21
+> **Owner:** Proprietor · **Approved by:** Board of Trustees of Autistic Girls Network
 
 ## 1. Commitment to achieving Net Zero
 

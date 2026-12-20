@@ -37,7 +37,7 @@ related_policies:
   - "[[Behaviour and Regulation Policy v10.26]]"
   - "[[Online Safety Policy and Acceptable Use v10.26]]"
   - "[[RSHE Policy v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
 aliases:
   - "policies/safeguarding/Child-on-Child Abuse Policy (Summary for parents) v10.25"
 source_file: "Child-on-Child Abuse Policy (Summary for parents) v10.25.md (08.26 content)"
@@ -76,7 +76,7 @@ This policy should be read alongside The Haven’s:
 
   - **[[RSHE Policy v10.26]]**
 
-  - **[[Prevent Duty Policy v10.26]]**
+  - **[[Prevent Duty Policy v12.26]]**
 
   - **[[Staff Conduct Policy v10.26]]**
 
