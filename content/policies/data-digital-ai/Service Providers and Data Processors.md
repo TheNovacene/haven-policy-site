@@ -24,7 +24,7 @@ related_policies:
   - "[[Terms and Conditions v10.26]]"
 source_file: ""
 ingested: 2026-10-19
-notes: "Updated 20 December 2026: Pencil Spaces (online classroom) and The Novacene (systems administration) added; Google edition name corrected. Earlier note: Public list of The Haven's data processors, created 19 October 2026 so that clause 8.3 of the Terms and Conditions has a real page to link to. The filename deliberately has no version suffix, so the web address stays the same when the list changes (the T&Cs and Privacy Notice link to it). Version is tracked in frontmatter. Factual list rather than a policy; update it whenever a provider is added or removed, at the same time as the DPIA and processor register."
+notes: "Updated 20 December 2026: Pencil Spaces (online classroom) and The Novacene (systems administration) added. Earlier note: Public list of The Haven's data processors, created 19 October 2026 so that clause 8.3 of the Terms and Conditions has a real page to link to. The filename deliberately has no version suffix, so the web address stays the same when the list changes (the T&Cs and Privacy Notice link to it). Version is tracked in frontmatter. Factual list rather than a policy; update it whenever a provider is added or removed, at the same time as the DPIA and processor register."
 ---
 # Service Providers and Data Processors
 
@@ -36,10 +36,10 @@ The Haven uses a small number of service providers to run its education. They ar
 
 | Provider | What The Haven uses it for | Information involved |
 |---|---|---|
-| **Google** (Google Workspace) | Email, live lessons (Google Meet), the learning platform (Google Classroom) and file storage (Google Drive) | Names, school email accounts, lesson participation, work submitted, messages |
+| **Google** (Google Workspace for Education) | Email, live lessons (Google Meet), the learning platform (Google Classroom) and file storage (Google Drive) | Names, school email accounts, lesson participation, work submitted, messages |
 | **TutorCruncher** | Enrolment, timetabling, invoicing and payments, and The Haven's safeguarding record | Learner and family contact details, attendance, invoices, support needs and safeguarding records |
 | **Cloudflare** | Secure hosting and sign-in protection for The Haven's own web portals and course library | Sign-in details (email address) and technical information such as IP addresses |
-| **Pencil Spaces** (Pencil Learning Technologies, Inc., United States) | The Haven's online classroom for live lessons, and lesson recordings | Names, sign-in details, live video and audio, chat messages, whiteboard and shared work, lesson recordings |
+| **Pencil Spaces** (Pencil Learning Technologies, United States) | The Haven's online classroom for live lessons, and lesson recordings | Names, sign-in details, live video and audio, chat messages, whiteboard and shared work, lesson recordings |
 | **The Novacene Ltd** (United Kingdom) | Administration and development of The Haven's systems, carried out by The Haven's Systems Architect | Administrative access to the systems listed above, limited to what administration requires |
 
 ## Changes to this list
