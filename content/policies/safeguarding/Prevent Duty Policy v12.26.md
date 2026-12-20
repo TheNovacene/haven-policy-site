@@ -168,7 +168,7 @@ This policy aims to:
 
 **d. IT and Filtering:**
 
-● The Haven's approved digital stack — **Google Classroom** (VLE/LMS), **Google Workspace for Education** (Meet, Drive, Gmail) and **TutorCruncher** (administration and safeguarding records) — is configured with role-based access, age-appropriate filtering and active monitoring aligned with the DfE *Filtering and Monitoring Standards* (2024).
+● The Haven's approved digital stack — **Google Classroom** (VLE/LMS), **Google Workspace for Education** (Meet, Drive, Gmail) and **TutorCruncher** (administration and safeguarding records) — is configured with role-based access, managed Haven accounts, the providers' own safety settings, and restrictions on external contact and third-party apps. Monitoring means staff supervision of live sessions and review of activity and session chat on Haven platforms; there is no automated alerting. The DfE *Filtering and Monitoring Standards* (2024) are the benchmark for the annual review of these arrangements.
 
 ● These filtering and monitoring controls cover Haven-owned platforms and accounts only. They do not extend to learners' own devices or home internet connections (see section 7).
 

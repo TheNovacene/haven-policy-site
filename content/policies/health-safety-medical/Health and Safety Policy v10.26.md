@@ -89,7 +89,7 @@ This policy covers live online sessions, asynchronous learning, staff remote wor
 
 ### Competent health and safety advice
 
-The Haven's competent person under the Management of Health and Safety at Work Regulations 1999 is the Health and Safety Lead (a role held by the Proprietor), who is completing the IOSH Managing Safely qualification. The Haven's risk profile is that of a wholly online provision whose staff work from home: there are no premises, vehicles, plant or hazardous substances.
+The Haven's competent person under the Management of Health and Safety at Work Regulations 1999 is the Health and Safety Lead (a role held by the Proprietor), who holds the IOSH Managing Safely qualification. The Haven's risk profile is that of a wholly online provision whose staff work from home: there are no premises, vehicles, plant or hazardous substances.
 
 Where a matter is outside the Health and Safety Lead's competence, for example an in-person event with unusual risks, advice is taken from a chartered health and safety practitioner and from Health and Safety Executive guidance before the activity goes ahead, and the advice is recorded with the risk assessment.
 
