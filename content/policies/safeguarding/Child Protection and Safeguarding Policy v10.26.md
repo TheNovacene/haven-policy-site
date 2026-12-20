@@ -83,10 +83,10 @@ notes: "Revised 20 and 22 October 2026 at the Proprietor's request, from the Goo
 | :---- | :---- | :---- |
 | 10.26 | April 2026 | Policy approved. |
 | 10.26 | August 2026 | Content revised. |
-| 10.26 | 20 October 2026 | Revised against Keeping Children Safe in Education 2026 (final edition, 1 September 2026) and the DfE Online Education Standards: training and annex references corrected; safer recruitment updated; shared DSL mailbox; new sections on mental health, young carers, prejudice-based harm, reduced timetables, serious violence, modern slavery, transfer of child protection files and informing parents; child-on-child abuse definition rewritten; Family Help terminology; external reporting routes; admission and attendance registers; Scotland and Wales frameworks. |
-| 10.26 | 27 October 2026 | Two additions at the Proprietor's request (tender review): new section on children with medical conditions, including allergies, reflecting the new paragraph in KCSIE 2026 (paragraph 252) on when an incident does and does not warrant a referral; and the route for a concern about the Head aligned with the Managing Allegations Against Staff Policy, under which the Co-Chair of Governors is the case manager on behalf of the Proprietor. |
-| 10.26 | 22 October 2026 | Gap check against KCSIE 2026 and the Online Education Standards. Added: Prevent, FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure, including concerns about the Head or Proprietor; DBS and TRA referrals; mobile phones; time and resources for the DSL and Deputy; confirmation of receipt for file transfers; register notifications; Appendix B. Settled: children questioning their gender; lesson recording (kept for one year); Monmouthshire entry. |
-| 10.26 | 20 November 2026 | Appendix A: local contacts and referral routes added for Norfolk learners (Children’s Advice and Duty Service, Education Duty Desk and LADO, Services to Home Educators, Transitional Education Service and Norfolk Virtual School), following Norfolk County Council’s review of non-school alternative provision. |
+| 10.26 | 20 October 2026 | Revised against KCSIE 2026 (final edition, 1 Sept 2026) and the DfE Online Education Standards: training and annex references corrected; safer recruitment updated; shared DSL mailbox; new sections on mental health, young carers, prejudice-based harm, reduced timetables, serious violence, modern slavery, transfer of child protection files and informing parents; child-on-child abuse definition rewritten; Family Help terminology; external reporting routes; admission and attendance registers; Scotland and Wales frameworks. |
+| 10.26 | 27 October 2026 | New section on children with medical conditions, including allergies, reflecting KCSIE 2026 (paragraph 252). |
+| 10.26 | 22 October 2026 | Gap check against KCSIE 2026 and the Online Education Standards. Added details: Prevent, FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure; mobile phones. |
+| 10.26 | 20 November 2026 | Appendix A: local contacts and referral routes added, Services to Home Educators, Transitional Education Service. |
 | 10.26 | December 2026 | New section on safeguarding adults at risk (Care Act 2014), covering a learner who turns 18 during a placement and an adult at risk seen or heard during a session, with matching staff training. Deepfakes named explicitly in the online safety section. Approved by the Board of Trustees of Autistic Girls Network. |
 
 ## Statement of Intent
@@ -107,7 +107,7 @@ This policy ensures:
 
 - A culture of openness, vigilance, and early intervention is fostered.
 
-The Designated Safeguarding Lead (DSL) role is held by the Head; the Deputy DSL (DDSL) role is held by the SENCo. Current postholders’ contact details are shared with staff and families at induction, and the DSL team is always reachable at dsl@autisticgirlsnetwork.org. Both are trained to the same standard, as Keeping Children Safe in Education requires of a deputy, and both are given the time, funding, training, resources and support they need to carry out the role. They are available during core operating hours.
+The Designated Safeguarding Lead (DSL) role is held by the Head; the Deputy DSL (DDSL) roles are held by the SENCo and the Operations Lead. Current postholders’ contact details are shared with staff and families at induction, and the DSL team is always reachable at dsl@autisticgirlsnetwork.org. They are available during core operating hours.
 
 ### Clarification on Digital Environments and Application
 
@@ -122,6 +122,7 @@ This policy has due regard to all relevant legislation and statutory guidance in
 ### Legislation
 
 - Children Act 1989
+- Care Act 2014 (safeguarding adults at risk)
 
 - Sexual Offences Act 2003
 
@@ -363,7 +364,7 @@ The Haven follows *Working Together to Safeguard Children 2026* and the local mu
 
 ## Children questioning their gender
 
-Keeping Children Safe in Education 2026 includes statutory guidance on children questioning their gender, and The Haven has regard to it. The parts of that guidance about toilets, changing rooms, sport and overnight accommodation do not apply, because The Haven has no premises, no toilets or changing facilities, offers no PE and runs no residential activity.
+Keeping Children Safe in Education 2026 includes statutory guidance on children questioning their gender, and The Haven has regard to it. The parts of that guidance about toilets, changing rooms, sport and overnight accommodation do not apply, because The Haven has no premises, no toilets or changing facilities, offers no in-person PE and runs no residential activity.
 
 Where a learner or their family asks The Haven to support a social transition, for example the use of a different name or pronouns in sessions, the request is considered case by case with the DSL. The risk to the learner, including from sharing the information, is considered first, and the involvement of parents and carers is considered in line with the guidance. A clear record is kept of what was requested, what was agreed and why, and each decision is reviewed regularly, with the review recorded. The Haven’s approach is neuro-affirming and identity-first, and is applied consistently with the Equality Act 2010.
 
