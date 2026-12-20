@@ -4,7 +4,7 @@ short_id: "HSP"
 slug: "health-and-safety-policy"
 version: "10.26"
 status: "live"
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-20
 next_review: 2027-10-01
 review_cycle: "annual"
 owner_role: "Health and Safety Lead"
@@ -19,6 +19,9 @@ sign_off_record:
   - version: "10.26"
     date: 2026-10-20
     approver_role: "Proprietor"
+  - version: "10.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - health-safety
 compliance:
@@ -42,9 +45,9 @@ related_policies:
   - "[[Online Safety Policy and Acceptable Use v10.26]]"
 source_file: "Health and Safety Policy v10.25.md"
 ingested: 2026-10-19
-notes: "Annual review (was due 2026-10-01). Changes: overall responsibility placed with the Proprietor as employer (was the Head/DSL); the Health and Safety Lead named consistently (previously also 'Health & Safety Coordinator'); legal framework expanded (MHSWR 1999, DSE Regulations, RIDDOR, First-Aid Regulations); new section on emergencies during live online sessions; DSE assessment for home workers; work-related stress; fire and venue safety for in-person events; outdated cross-reference numbers removed. Written to serve as the single 'health and safety policy' document for commissioners and Ofsted, with the detailed procedures in the related policies. Signed off by the Proprietor 20 October 2026."
+notes: "Annual review (was due 2026-10-01). Changes: overall responsibility placed with the Proprietor as employer (was the Head/DSL); the Health and Safety Lead named consistently (previously also 'Health & Safety Coordinator'); legal framework expanded (MHSWR 1999, DSE Regulations, RIDDOR, First-Aid Regulations); new section on emergencies during live online sessions; DSE assessment for home workers; work-related stress; fire and venue safety for in-person events; outdated cross-reference numbers removed. Written to serve as the single 'health and safety policy' document for commissioners and Ofsted, with the detailed procedures in the related policies. Signed off by the Proprietor 20 October 2026. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Policy statement names the approving body and the Health and Safety Lead; section 4 names the source of competent health and safety advice."
 ---
-**Date:** October 2026
+**Date:** December 2026
 **Review Date:** October 2027
 **Coordinator:** the Health and Safety Lead
 **Nominated Governor:** the Health and Safety Governor
@@ -55,6 +58,10 @@ notes: "Annual review (was due 2026-10-01). Changes: overall responsibility plac
 The Haven ensures, so far as is reasonably practicable, the health, safety and wellbeing of learners, staff, volunteers, contractors and visitors. The Haven is an online provision with no premises: learners join from home and staff work remotely. This policy sets out how The Haven meets its health and safety duties in that context, and for any in-person events it runs.
 
 It is The Haven's main health and safety policy. Detailed procedures are in the related policies listed in section 12.
+
+**Approved by:** Board of Trustees of Autistic Girls Network
+
+**Health and Safety Lead:** the Proprietor
 
 ## 2. Legal framework
 
@@ -79,6 +86,12 @@ This policy covers live online sessions, asynchronous learning, staff remote wor
 - **Designated Safeguarding Lead:** leads where a health and safety matter is also a safeguarding concern.
 - **All staff:** follow safe working practices, complete display screen equipment (DSE) self-assessments, report hazards and incidents, and take part in training.
 - **Parents and carers:** are responsible for the physical environment in which their child learns at home. The Haven gives guidance on safe home learning spaces.
+
+### Competent health and safety advice
+
+The Haven's competent person under the Management of Health and Safety at Work Regulations 1999 is the Health and Safety Lead (a role held by the Proprietor), who holds the IOSH Managing Safely qualification. The Haven's risk profile is that of a wholly online provision whose staff work from home: there are no premises, vehicles, plant or hazardous substances.
+
+Where a matter is outside the Health and Safety Lead's competence, for example an in-person event with unusual risks, advice is taken from a chartered health and safety practitioner and from Health and Safety Executive guidance before the activity goes ahead, and the advice is recorded with the risk assessment.
 
 ## 5. Risk assessment
 

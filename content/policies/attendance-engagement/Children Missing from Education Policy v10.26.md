@@ -4,7 +4,7 @@ short_id: "CMEP"
 slug: "children-missing-from-education-policy"
 version: "10.26"
 status: "live"
-last_reviewed: 2026-10-27
+last_reviewed: 2026-12-20
 next_review: 2027-10-01
 review_cycle: "annual, and each September when Keeping Children Safe in Education is reissued"
 owner_role: "Head"
@@ -13,6 +13,9 @@ sign_off_record:
   - version: "10.25"
     date: 2025-10-01
     approver_role: "Proprietor + Governing Body"
+  - version: "10.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - children-missing-education
   - attendance
@@ -36,9 +39,9 @@ related_policies:
   - "[[Referrals and Admissions Policy]]"
 source_file: "Children Missing from Education Policy v10.25.md (rebuilt)"
 ingested: 2026-10-27
-notes: "Rebuilt 27 October 2026 at the Proprietor's request (tender review). The previous version was a maintained-school template: it cited KCSIE 2025 and the 2022 attendance guidance, described admission-register duties that apply to registered schools, and had a review date of August 2026. This version states The Haven's actual position (not a DfE-registered school; no admission register in the statutory sense; duty is prompt reporting into the commissioning school or local authority), distinguishes community-based early help from targeted Family Help in line with KCSIE 2026 and Working Together 2026, cites the August 2024 attendance guidance, and adds Virtual School Heads for looked-after children. Review date rolled to October 2027. Signed-off status to be recorded on publication."
+notes: "Rebuilt 27 October 2026 at the Proprietor's request (tender review). The previous version was a maintained-school template: it cited KCSIE 2025 and the 2022 attendance guidance, described admission-register duties that apply to registered schools, and had a review date of August 2026. This version states The Haven's actual position (not a DfE-registered school; no admission register in the statutory sense; duty is prompt reporting into the commissioning school or local authority), distinguishes community-based early help from targeted Family Help in line with KCSIE 2026 and Working Together 2026, cites the August 2024 attendance guidance, and adds Virtual School Heads for looked-after children. Review date rolled to October 2027. Signed-off status to be recorded on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Section 7 now states first day calling and the 10-day reporting requirement explicitly."
 ---
-**Date:** October 2026  
+**Date:** December 2026  
 **Review Date:** October 2027, and each September when Keeping Children Safe in Education is reissued  
 **Coordinator:** the Head  
 **Nominated Governor:** the Safeguarding Governor  
@@ -139,6 +142,15 @@ The steps below describe The Haven's response. They run alongside, not instead o
 
 **Records**
 - Attendance for every live session is recorded in The Haven's register. Safeguarding concerns and the actions taken are recorded in TutorCruncher, The Haven's safeguarding record system. Patterns are reviewed weekly at the safeguarding meeting and the review is minuted.
+
+### Reporting a child missing education to the local authority
+
+A child missing education is a child of compulsory school age who is not registered at a school and is not receiving suitable education otherwise than at a school (section 4 gives the full definition).
+
+- **First day calling:** the steps above begin on the first day a learner does not join a session without explanation.
+- **Ten days:** where a learner has been out of education for 10 school days or more, and in any case as soon as we cannot establish that the learner is safe and receiving education, the DSL reports the learner to the home local authority's Children Missing Education officer and to the commissioner. Where the placing local authority has its own Children Missing from Education reporting route, we use it and tell its placement team at the same time.
+- **Earlier where there is concern:** The Haven does not wait for 10 days where it has any reason to be concerned about a learner's safety or welfare.
+- **Commissioner notifications:** we also tell the commissioner if a learner does not start on the agreed date, and if a learner has not attended or engaged for four consecutive weeks.
 
 ## 8. Early help and Family Help
 

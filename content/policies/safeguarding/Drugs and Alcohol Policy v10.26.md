@@ -34,7 +34,7 @@ related_policies:
   - "[[Child Protection and Safeguarding Policy v10.26]]"
   - "[[Behaviour and Regulation Policy v10.26]]"
   - "[[RSHE Policy v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
   - "[[Staff Conduct Policy v10.26]]"
   - "[[Online Safety Policy and Acceptable Use v10.26]]"
 source_file: "Drugs and Alcohol Policy v10.25.md"

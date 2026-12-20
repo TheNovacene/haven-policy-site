@@ -4,7 +4,7 @@ short_id: "MAASP"
 slug: "managing-allegations-against-staff-policy"
 version: "10.26"
 status: "live"
-last_reviewed: 2026-10-27
+last_reviewed: 2026-12-20
 next_review: 2027-04-29
 review_cycle: "annual"
 owner_role: "Designated Safeguarding Lead"
@@ -16,6 +16,9 @@ sign_off_record:
   - version: "04.26"
     date: 2026-04-29
     approver_role: "Proprietor + Governing Body"
+  - version: "10.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - managing-allegations
   - safeguarding
@@ -42,9 +45,9 @@ aliases:
   - "policies/safeguarding/Managing Allegations Against Staff Policy v01.26"
 source_file: "Managing Allegations Against Staff Policy v01.26.md (08.26 content)"
 ingested: 2026-10-27
-notes: "Version 10.26, 27 October 2026, at the Proprietor's request (tender review). Working Together citation updated from 2023 to 2026 alongside KCSIE 2026. Governance question closed: the Proprietor confirmed on 27 October 2026 that the Co-Chair of Governors (chair of the proprietor board of trustees) is the case manager for an allegation concerning the Head; policy aligned throughout and the open governance note removed. Title and slug corrected (the title carried the version number; the header said 01.26 while the page said 08.26). The 08.26 review of the previous version was never signed off, so this version supersedes it. Next review date unchanged."
+notes: "Version 10.26, 27 October 2026, at the Proprietor's request (tender review). Working Together citation updated from 2023 to 2026 alongside KCSIE 2026. Governance question closed: the Proprietor confirmed on 27 October 2026 that the Co-Chair of Governors (chair of the proprietor board of trustees) is the case manager for an allegation concerning the Head; policy aligned throughout and the open governance note removed. Title and slug corrected (the title carried the version number; the header said 01.26 while the page said 08.26). The 08.26 review of the previous version was never signed off, so this version supersedes it. Next review date unchanged. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Reviewed; no change to the text."
 ---
-**Date:** October 2026  
+**Date:** December 2026  
 **Review Date:** April 2027 (or sooner if statutory guidance changes)  
 **Policy Owner:** Designated Safeguarding Lead (DSL)  
 **Nominated Governor:** Safeguarding Governor  

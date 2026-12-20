@@ -4,7 +4,7 @@ short_id: "CPSP"
 slug: "child-protection-and-safeguarding-policy"
 version: "10.26"
 status: "live"
-last_reviewed: 2026-10-27
+last_reviewed: 2026-12-20
 next_review: 2027-04-29
 review_cycle: "annual, and each September when KCSIE is reissued"
 owner_role: "Designated Safeguarding Lead"
@@ -22,6 +22,9 @@ sign_off_record:
   - version: "10.26"
     date: 2026-10-22
     approver_role: "Designated Safeguarding Lead"
+  - version: "10.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - safeguarding
   - child-protection
@@ -47,7 +50,7 @@ compliance:
 applies_to: ["haven"]
 related_policies:
   - "[[Online Safety Policy and Acceptable Use v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
   - "[[Managing Allegations Against Staff Policy v10.26]]"
   - "[[Safer Recruitment and Use of Volunteers Policy v10.26]]"
   - "[[Child-on-Child Abuse Policy (Summary for parents) v10.26]]"
@@ -61,9 +64,9 @@ related_policies:
   - "[[Accidents, Incidents and First Aid Policy v04.26]]"
 source_file: "Child Protection and Safeguarding Policy v01.26.docx"
 ingested: 2026-04-29
-notes: "Revised 20 and 22 October 2026 at the Proprietor's request, from the Google Doc 'Child Protection and Safeguarding Policy v10.26 REVISED 22 Oct 2026'. 20 October: reviewed against KCSIE 2026 (final edition, in force 1 September 2026) and the DfE Online Education Standards; Annex A (condensed Part one) withdrawn so all staff read Part one in full and annexes cited by title and new letter; safer recruitment updated for the Crime and Policing Act 2026; dsl@ mailbox for all DSL routes; new sections on mental health, young carers, prejudice-based harm, reduced timetables, serious violence, modern slavery, transfer of CP files and informing parents; child-on-child abuse rewritten; Family Help terminology; external reporting routes; admission and attendance registers; Scotland and Wales. 22 October: gap check against KCSIE 2026 and the Online Education Standards. Added Prevent, the FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure including concerns about the Head or Proprietor; DBS and TRA referrals; mobile phones; time and resources for the DSL and Deputy; confirmation of receipt for file transfers; register notifications; Appendix B (national contacts); version history table. Settled: children questioning their gender; lesson recordings kept for one year; Monmouthshire entry. Published body is the approved Doc converted to vault markdown with no wording changes; the sign-off table (which named the DSL) is replaced by this record, per the roles-not-names rule. Signed by the DSL 22 October 2026 and confirmed as approved by the Proprietor on 22 October 2026 via the Systems Architect; the Proprietor and Safeguarding Governor signature rows in the Doc were blank at publication. Practice still to put in place per the Head's earlier comments: CP file transfers and the learner safeguarding induction. Amended 27 October 2026 at the Proprietor's request (tender review), version number unchanged: new section on children with medical conditions including allergies (KCSIE 2026 paragraph 252); concern-about-the-Head route aligned with the Managing Allegations Against Staff Policy (Co-Chair of Governors as case manager). Amendment to be confirmed by the DSL and Proprietor on publication."
+notes: "Revised 20 and 22 October 2026 at the Proprietor's request, from the Google Doc 'Child Protection and Safeguarding Policy v10.26 REVISED 22 Oct 2026'. 20 October: reviewed against KCSIE 2026 (final edition, in force 1 September 2026) and the DfE Online Education Standards; Annex A (condensed Part one) withdrawn so all staff read Part one in full and annexes cited by title and new letter; safer recruitment updated for the Crime and Policing Act 2026; dsl@ mailbox for all DSL routes; new sections on mental health, young carers, prejudice-based harm, reduced timetables, serious violence, modern slavery, transfer of CP files and informing parents; child-on-child abuse rewritten; Family Help terminology; external reporting routes; admission and attendance registers; Scotland and Wales. 22 October: gap check against KCSIE 2026 and the Online Education Standards. Added Prevent, the FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure including concerns about the Head or Proprietor; DBS and TRA referrals; mobile phones; time and resources for the DSL and Deputy; confirmation of receipt for file transfers; register notifications; Appendix B (national contacts); version history table. Settled: children questioning their gender; lesson recordings kept for one year; Monmouthshire entry. Published body is the approved Doc converted to vault markdown with no wording changes; the sign-off table (which named the DSL) is replaced by this record, per the roles-not-names rule. Signed by the DSL 22 October 2026 and confirmed as approved by the Proprietor on 22 October 2026 via the Systems Architect; the Proprietor and Safeguarding Governor signature rows in the Doc were blank at publication. Practice still to put in place per the Head's earlier comments: CP file transfers and the learner safeguarding induction. Amended 27 October 2026 at the Proprietor's request (tender review), version number unchanged: new section on children with medical conditions including allergies (KCSIE 2026 paragraph 252); concern-about-the-Head route aligned with the Managing Allegations Against Staff Policy (Co-Chair of Governors as case manager). Amendment to be confirmed by the DSL and Proprietor on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: safeguarding adults at risk; deepfakes."
 ---
-**Approved Date:** April 2026 (content revised August and October 2026; see version history)
+**Approved Date:** April 2026 (content revised August, October and December 2026; see version history)
 
 **Review Date:** April 2027, and in any event each September when Keeping Children Safe in Education is reissued
 
@@ -84,6 +87,7 @@ notes: "Revised 20 and 22 October 2026 at the Proprietor's request, from the Goo
 | 10.26 | 27 October 2026 | Two additions at the Proprietor's request (tender review): new section on children with medical conditions, including allergies, reflecting the new paragraph in KCSIE 2026 (paragraph 252) on when an incident does and does not warrant a referral; and the route for a concern about the Head aligned with the Managing Allegations Against Staff Policy, under which the Co-Chair of Governors is the case manager on behalf of the Proprietor. |
 | 10.26 | 22 October 2026 | Gap check against KCSIE 2026 and the Online Education Standards. Added: Prevent, FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure, including concerns about the Head or Proprietor; DBS and TRA referrals; mobile phones; time and resources for the DSL and Deputy; confirmation of receipt for file transfers; register notifications; Appendix B. Settled: children questioning their gender; lesson recording (kept for one year); Monmouthshire entry. |
 | 10.26 | 20 November 2026 | Appendix A: local contacts and referral routes added for Norfolk learners (Children’s Advice and Duty Service, Education Duty Desk and LADO, Services to Home Educators, Transitional Education Service and Norfolk Virtual School), following Norfolk County Council’s review of non-school alternative provision. |
+| 10.26 | December 2026 | New section on safeguarding adults at risk (Care Act 2014), covering a learner who turns 18 during a placement and an adult at risk seen or heard during a session, with matching staff training. Deepfakes named explicitly in the online safety section. Approved by the Board of Trustees of Autistic Girls Network. |
 
 ## Statement of Intent
 
@@ -369,7 +373,7 @@ Where a learner or their family asks The Haven to support a social transition, f
 
 - Responsibility for technical oversight and cyber security rests with the Systems Architect, working with the Data Protection Officer, in line with the DfE *Cyber Security Standards for Schools and Colleges* and current DfE guidance on generative AI in education. Cyber security risks are assessed and mitigated, and the assessment is reviewed alongside the annual online safety review.
 
-- The Haven’s curriculum includes explicit RSHE content on online safety. Teaching addresses the four areas of online risk: content, contact, conduct, and commerce. Following Keeping Children Safe in Education 2026, generative AI is treated as a risk factor within contact and conduct, including harmful interactions with AI chatbots and companion-style systems, and the creation or sharing of nudes and semi-nudes that have been digitally altered or wholly generated using AI. Learners are supported to navigate misinformation, AI risks, sextortion, and digital misogyny.
+- The Haven’s curriculum includes explicit RSHE content on online safety. Teaching addresses the four areas of online risk: content, contact, conduct, and commerce. Staff and learners are taught about deepfakes (images, video or audio created or altered by AI to look or sound real), which are treated in exactly the same way as any other harmful or abusive content. Following Keeping Children Safe in Education 2026, generative AI is treated as a risk factor within contact and conduct, including harmful interactions with AI chatbots and companion-style systems, and the creation or sharing of nudes and semi-nudes that have been digitally altered or wholly generated using AI. Learners are supported to navigate misinformation, AI risks, sextortion, and digital misogyny.
 
 - **Mobile phones and personal devices.** Keeping Children Safe in Education 2026 expects schools to be mobile phone-free environments by default. The Haven has no premises and learners take part from their own devices at home, so that expectation cannot be applied as written, and The Haven does not set the rules of a learner’s home. In its place, learners are taught about phones, social media and online risk in RSHE, staff stay alert to the effect of device use on a learner’s safety and wellbeing, and the DSL talks with families where phone or device use is a concern.
 
@@ -551,6 +555,42 @@ A low-level concern is a concern that does not meet the harm threshold but sugge
 
 - Where a teacher has been dismissed, or would have been had they not left, for serious misconduct, the DSL considers a referral to the Teaching Regulation Agency.
 
+## Safeguarding adults at risk
+
+This policy is mainly about children, meaning anyone under 18. The Haven also has a duty of care to adults at risk whom its staff come across in the course of their work. The term "adult at risk" comes from the Care Act 2014.
+
+### Who is an adult at risk
+
+Under section 42 of the Care Act 2014 an adult at risk is a person aged 18 or over who:
+
+- has needs for care and support, whether or not the local authority is meeting any of those needs;
+- is experiencing, or is at risk of, abuse or neglect; and
+- as a result of those needs is unable to protect themselves against the abuse or neglect, or the risk of it.
+
+Abuse of an adult can be physical, domestic, sexual, psychological, financial or material, discriminatory or organisational. It includes modern slavery, neglect and acts of omission, and self-neglect.
+
+### The two situations staff are most likely to meet
+
+- **A learner who turns 18 during a placement.** From their 18th birthday a learner is an adult, and the adult safeguarding procedures in this section apply in place of the child protection procedures. The learner's own views and wishes carry more weight, and their consent to a referral is sought unless one of the exceptions below applies. Before a learner turns 18 the DSL reviews their record, agrees with the learner, family and commissioner how any open concerns will be carried forward, and where needed makes contact with adult social care so that support does not stop at 18.
+- **An adult at risk seen or heard during a session.** Because learners join from home, staff may see or hear something on camera or microphone that suggests an adult in the household is being harmed or neglected, for example a parent or carer who is being abused, or an adult who depends on others for care and is not receiving it. Staff would report it to the DSL. Where a child lives in the same household, the DSL also considers the risk to the child under the child protection procedures in this policy, because domestic abuse and neglect in a household are safeguarding concerns for the child as well.
+
+### Spot, report, record
+
+- **Spot.** Staff are trained to recognise the signs of abuse and neglect of adults as well as children: unexplained injuries, fear of another person, controlling behaviour, an adult who is not allowed to speak for themselves, signs that someone is not being fed, cared for or given medication, sudden shortage of money, or what the adult or learner says.
+- **Report.** If anyone is in immediate danger, call 999. Otherwise tell the DSL, or a Deputy DSL, immediately, in the same way as for a concern about a child. Do not question the adult, promise confidentiality or confront anyone.
+- **Record.** Write down what was seen or heard, in the person's own words where possible, with the date and time, and save it in The Haven's safeguarding record within one working hour. Record the decision made and the reason for it.
+
+### What the DSL does
+
+- The DSL decides the same day whether to raise an adult safeguarding concern with the local authority adult social care service for the area where the adult lives. The Haven follows the procedures of the Safeguarding Adults Board for that area. The DSL holds the adult safeguarding contact for each area in which The Haven has a placement.
+- **Consent and capacity.** Adult safeguarding follows the principle of making safeguarding personal: wherever it is safe to do so, the adult is asked what they want to happen and their consent to a referral is sought. A referral is made without consent where the adult appears to lack the mental capacity to make the decision (Mental Capacity Act 2005), where other people including children are at risk, where a crime may have been committed, or where the adult is being coerced or is at risk of serious harm.
+- The DSL tells the commissioner of the learner's placement where the concern affects the learner, and records the outcome.
+- The six principles of adult safeguarding guide every decision: empowerment, prevention, proportionality, protection, partnership and accountability.
+
+### Training
+
+How to spot, report and record a concern about an adult at risk is included in staff induction and in annual safeguarding training.
+
 ## Early Help and multi-agency work (what “early help” means here)
 
 The DSL coordinates early help so learners receive support at the right time. Under *Working Together to Safeguard Children 2026*, targeted early help is delivered through local Family Help services; because our learners live across many local authority areas, the DSL uses the published threshold document and referral route for the learner’s home authority in each case. We work with: Family Help and Family Hubs; CAMHS; School Nursing; Education Welfare; SEND services; Youth Justice; Police Public Protection; and voluntary/community partners. The DSL will:
@@ -612,6 +652,8 @@ What is reviewed reflects what The Haven actually controls: administrative setti
 - Governors and trustees also read **Part two** of KCSIE and confirm this in the same way.
 
 ### Training for all staff includes:
+
+- How to spot, report and record a concern about an adult at risk (see the section on safeguarding adults at risk).
 
 - Review of this policy and DfE (2026) ‘Keeping children safe in education 2026’
 

@@ -4,7 +4,7 @@ short_id: "OSAU"
 slug: "online-safety-policy-and-acceptable-use"
 version: "10.26"
 status: "live"
-last_reviewed: 2026-10-27
+last_reviewed: 2026-12-20
 next_review: 2027-04-29
 review_cycle: "annual"
 owner_role: "Designated Safeguarding Lead"
@@ -16,6 +16,9 @@ sign_off_record:
   - version: "04.26"
     date: 2026-04-29
     approver_role: "Proprietor + Governing Body"
+  - version: "10.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - online-safety
   - safeguarding
@@ -37,7 +40,7 @@ aliases:
 applies_to: ["haven"]
 related_policies:
   - "[[Child Protection and Safeguarding Policy v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
   - "[[Bring Your Own Device (BYOD) Policy v01.26]]"
   - "[[Information and Cyber Security Policy v10.26]]"
   - "[[Staff Safer Internet Agreement v10.26]]"
@@ -48,9 +51,9 @@ related_policies:
   - "[[Navigating the Digital Age of Consent_ A Guide for Parents at The Haven v10.25]]"
 source_file: "Online Safety & Acceptable Use v01.26.md (08.26 content)"
 ingested: 2026-10-27
-notes: "Version 10.26, 27 October 2026, at the Proprietor's request (tender review). Housekeeping: the file (and so the URL) said v01.26 while the page said v08.26; filename, header and version now match. Working Together citation updated from 2023 to 2026. No other change to the text of the 08.26 KCSIE 2026 review, which this version supersedes as that review was never formally signed off. Next review date unchanged."
+notes: "Version 10.26, 27 October 2026, at the Proprietor's request (tender review). Housekeeping: the file (and so the URL) said v01.26 while the page said v08.26; filename, header and version now match. Working Together citation updated from 2023 to 2026. No other change to the text of the 08.26 KCSIE 2026 review, which this version supersedes as that review was never formally signed off. Next review date unchanged. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: 4.2a Online Safety Lead; remote session safeguards (section 5); 9.1a four areas of online risk."
 ---
-**Date:** October 2026  
+**Date:** December 2026  
 **Review Date:** April 2027 (or sooner if statutory guidance changes)  
 **Policy Owner:** Designated Safeguarding Lead (DSL)  
 **Nominated Governor:** Safeguarding Governor  
@@ -264,6 +267,21 @@ The DSL:
 
   - coordinates communication in serious incidents.
 
+### 4.2a Online Safety Lead
+
+**Identity:** the Online Safety Lead is the Designated Safeguarding Lead, a role held by the Head. In the DSL's absence the Deputy DSLs (the SENCo and the Operations Lead) act. Current postholders' names are shared with staff, families and commissioners at induction.
+
+**Contact:** dsl@autisticgirlsnetwork.org, monitored throughout school hours.
+
+**Role and responsibilities:**
+
+- Lead responsibility for online safety as part of safeguarding, including the annual review of filtering and monitoring with the Systems Architect and the Safeguarding Governor.
+- Receive, record and act on every online safety concern, and decide on referral to children's social care, the police, CEOP or the Internet Watch Foundation.
+- Make sure staff, learners and parent carers know how to report an online concern.
+- Make sure online safety is covered in staff induction and annual training, and taught to learners through RSHE.
+- Approve any new platform or AI tool before it is used with learners, with the Data Protection Officer.
+- Report online safety incidents and trends to governors every term.
+
 ### 4.3 Cyber Security and Platform Incidents
   - Operational responsibility for responding to cyber-attacks, data breaches, or platform failures sits with senior leadership, in consultation with:
     
@@ -310,6 +328,19 @@ The Haven undertakes proportionate due diligence to ensure platforms are safe an
   - Platforms are accessed via secure log-in credentials.
 
   - Personal accounts are not used for teaching or safeguarding communication.
+
+### Remote sessions: additional safeguards
+
+All Haven teaching is remote. In addition to the platform controls above:
+
+- An educator is present for the whole of every live session and admits learners individually. Learners are never left in a session without a member of staff.
+- All live sessions, including one-to-one sessions, are recorded, with access to recordings restricted.
+- One-to-one sessions are timetabled in advance, take place only on approved platforms and are never arranged privately between an educator and a learner.
+- Private messaging between learners is switched off by default and session chat is visible to the educator.
+- Cameras and microphones are optional for learners. Staff teach from a neutral, appropriate space and are dressed professionally.
+- Each learner's home address and emergency contacts are held and checked termly, so that staff can contact a parent or carer, or call 999 with the address, if a learner appears to be at immediate risk during a session.
+- A parent, carer or other responsible adult is expected to be contactable while a learner is in a live session.
+- Staff never contact learners through personal accounts, personal phone numbers or social media.
 
 ## 6. Monitoring and Oversight
   - Live sessions are supervised and moderated by staff.
@@ -382,6 +413,17 @@ The Online Safety Act 2023 places duties on regulated user-to-user and search se
   - **Primary priority content harmful to children** — pornography; content that encourages, promotes or instructs self-harm; suicide content; content that encourages eating disorders.
   - **Priority content harmful to children** — abusive or hateful content (including based on protected characteristics); bullying content; serious violence; harmful substances content; dangerous stunts and challenges.
   - **AI-generated harm** — the Online Safety Act applies equally to AI-generated content. Deepfakes, AI-generated CSAM, AI-generated grooming content, and synthetic intimate imagery are treated identically to non-AI counterparts.
+
+### 9.1a The four areas of online risk
+
+Keeping Children Safe in Education groups online risk into four areas. The Haven addresses each in lessons, on its platforms, and in the guidance it gives families for the time learners spend online outside provision.
+
+- **Content:** being exposed to illegal, inappropriate or harmful content, for example pornography, racism, misogyny, self-harm or suicide content, extremism, misinformation and disinformation. Staff check every link, video and resource before sharing it; learners are taught to question what they see and to tell an adult.
+- **Contact:** being subjected to harmful online interaction with other users, for example grooming, peer pressure, cyberbullying, commercial advertising aimed at children, and adults posing as children. This includes AI chatbots and companion-style tools.
+- **Conduct:** online behaviour that increases the likelihood of, or causes, harm, for example making, sending and receiving explicit images (including nudes, semi-nudes and deepfakes), sharing other explicit content, and online bullying.
+- **Commerce:** risks such as online gambling, inappropriate advertising, phishing and financial scams. Learners are taught to recognise them through RSHE, and any concern is reported to the DSL. Suspected phishing aimed at staff or learners is also reported to the Systems Architect.
+
+**Outside provision:** learners use their own devices at home, which The Haven does not filter or monitor (see 9.3). We therefore give parent carers guidance at induction on home filtering, parental controls and age-appropriate settings, signpost them to current advice, and ask them to tell us about any online concern so that it can be handled as a safeguarding matter.
 
 ### 9.2 Our operational response
 

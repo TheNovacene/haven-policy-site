@@ -39,7 +39,7 @@ related_policies:
   - "[[Data Protection (UK GDPR), Confidentiality & Privacy Policy v10.26]]"
   - "[[Staff Conduct Policy v10.26]]"
   - "[[Child Protection and Safeguarding Policy v10.26]]"
-  - "[[Prevent Duty Policy v10.26]]"
+  - "[[Prevent Duty Policy v12.26]]"
   - "[[Online Safety Policy and Acceptable Use v10.26]]"
   - "[[Bring Your Own Device (BYOD) Policy v01.26]]"
   - "[[Navigating the Digital Age of Consent_ A Guide for Parents at The Haven v10.25]]"
@@ -65,7 +65,7 @@ notes: "Wording correction 25 November 2026, at the Proprietor's request: the da
 
   - [[Child Protection and Safeguarding Policy v10.26]]
 
-  - [[Prevent Duty Policy v10.26]]
+  - [[Prevent Duty Policy v12.26]]
 
   - [[Navigating the Digital Age of Consent_ A Guide for Parents at The Haven v10.25]]
 
