@@ -5,7 +5,7 @@ slug: "data-retention-policy-and-data-breach-procedure"
 subtitle: "The Haven — The Haven"
 version: "05.26"
 status: "live"
-last_reviewed: 2026-05-21
+last_reviewed: 2026-12-20
 next_review: 2027-05-21
 review_cycle: "annual"
 owner_role: "Data Protection Officer"
@@ -14,6 +14,9 @@ sign_off_record:
   - version: "05.26"
     date: 2026-04-29
     approver_role: "Proprietor + Governing Body"
+  - version: "05.26"
+    date: 2026-12-20
+    approver_role: "Board of Trustees of Autistic Girls Network"
 themes:
   - "data-protection"
   - "data-retention"
@@ -26,19 +29,19 @@ applies_to: ["haven"]
 related_policies: []
 source_file: "Data Retention and Breach Policy.docx"
 ingested: 2026-05-21
-notes: "Wording correction 25 November 2026, at the Proprietor's request: the data protection role is titled Data Protection Officer consistently and is recorded as held by the Proprietor. No change to procedure; version unchanged."
+notes: "Amended 20 December 2026: a commissioner's contractual retention period applies where it is longer than this schedule; commissioned placement records added to the schedule, including retention until 75 years from the child's date of birth where a commissioner requires it, with archiving arrangements; retention schedule table moved under section 4 and a superseded document-control table removed. Version unchanged. Earlier note: Wording correction 25 November 2026, at the Proprietor's request: the data protection role is titled Data Protection Officer consistently and is recorded as held by the Proprietor. No change to procedure; version unchanged."
 ---
 # Data Retention Policy and Data Breach Procedure
 
 > [!info]
-> **Status:** live (signed off 29 April 2026) · **Version:** 05.26 · **Last reviewed:** 2026-05-21 · **Next review:** 2027-05-21
-> **Owner:** Data Protection Officer · **Approved by:** Proprietor + Governing Body
+> **Status:** live (signed off 29 April 2026) · **Version:** 05.26 · **Last reviewed:** 2026-12-20 · **Next review:** 2027-05-21
+> **Owner:** Data Protection Officer · **Approved by:** Board of Trustees of Autistic Girls Network
 
 ## Part A: Data Retention Policy
 
 ### 1. Purpose
 
-This policy sets out how long The Haven retain personal data, and the principles by which retention periods are decided. It supports compliance with the UK GDPR principle of storage limitation, the Data Protection Act 2018, and statutory record-keeping obligations relevant to education, safeguarding, and charity governance.
+This policy sets out how long The Haven retains personal data, and the principles by which retention periods are decided. It supports compliance with the UK GDPR principle of storage limitation, the Data Protection Act 2018, and statutory record-keeping obligations relevant to education, safeguarding, and charity governance.
 
 ### 2. Scope
 
@@ -50,10 +53,31 @@ This policy applies to all personal data held by The Haven, in any format, inclu
 - Retention periods are documented, reviewed annually, and justified.
 - Safeguarding records are retained in line with statutory expectations, which generally exceed the period for ordinary education records.
 - Where statutory minimum periods apply, those override this policy's defaults.
+- Where a commissioner's contract requires a longer period than this schedule, the contractual period applies to the records of that placement.
 - At end of retention, data is securely deleted, or anonymised where there is a legitimate ongoing purpose for which identification is no longer required.
 ### 4. Retention schedule
 
-The following retention periods apply. Where statutory guidance changes, the schedule is updated.
+The following retention periods apply. Where statutory guidance changes, the schedule is updated. Where a commissioner's contract sets a longer period for records of a placement, that longer period applies to those records.
+
+| Category | Examples | Retention period |
+|---|---|---|
+| Learner education records | Reports, assessment data, mentor notes, attendance records | Current age + 25 years (or until age 25), in line with DfE / Ofsted guidance |
+| Safeguarding records | Child protection files, chronologies, DSL records | Held in line with Keeping Children Safe in Education and IICSA guidance — until age 25 minimum; longer where indicated by ongoing concern or LADO involvement |
+| Commissioned placement records, where the commissioner requires a longer period | Paperwork relating to the placement of a child by a local authority: referral, offer and placement agreement, reviews, reports and correspondence | The period the commissioner's contract requires. Where a commissioner requires it, until 75 years from the child's date of birth |
+| Admissions records (unsuccessful) | Referrals not progressed to placement | 12 months |
+| Family communication records | Emails, meeting notes | Duration of placement + 6 years |
+| Lesson recordings | Live session recordings | Reviewed against need; default deletion at end of academic year unless safeguarding/QA review requires longer retention |
+| Examination records | Coursework, candidate records, results | In line with awarding body requirements (typically 6 years) |
+| Staff records | Recruitment, contracts, supervision, training | Duration of employment + 6 years |
+| DBS check records | Date of check and certificate number only | Duration of employment; certificate not retained |
+| Safer recruitment records | Application forms, interview notes, references | 6 months for unsuccessful candidates; duration of employment + 6 years for successful candidates |
+| Financial records | Invoices, payments, payroll | 7 years (HMRC requirement) |
+| Governor records | Minutes, decisions, registers | Permanently (charity governance) |
+| Complaints records | Complaint correspondence and outcomes | 6 years from resolution |
+| IT system logs | Platform activity logs, audit logs | 12 months default; longer where required for safeguarding or security investigation |
+| Marketing consents | Newsletter opt-in records | Until withdrawal of consent + 2 years for evidence |
+
+**Records kept under a long commissioner retention period.** When the placement ends, these records are moved to a restricted archive in The Haven's Google Workspace, with access limited to the Data Protection Officer and the Head. The date on which they are due for deletion is recorded in the retention register. If The Haven were to close, the records would be transferred to the commissioning local authority.
 
 ### 5. Method of deletion
 
@@ -147,27 +171,3 @@ After every notifiable breach, and at least annually for the breach register as 
 ## 18. Review
 
 This policy is reviewed annually by the Data Protection Officer and approved by the Board of Governors.
-
-| Document version | 1.0 |
-|---|---|
-| Date issued | May 2026 |
-| Next review | May 2027 |
-| Document owner | Data Protection Officer |
-| Approved by | Board of Governors |
-
-| Category | Examples | Retention period |
-|---|---|---|
-| Learner education records | Reports, assessment data, mentor notes, attendance records | Current age + 25 years (or until age 25), in line with DfE / Ofsted guidance |
-| Safeguarding records | Child protection files, chronologies, DSL records | Held in line with Keeping Children Safe in Education and IICSA guidance — until age 25 minimum; longer where indicated by ongoing concern or LADO involvement |
-| Admissions records (unsuccessful) | Referrals not progressed to placement | 12 months |
-| Family communication records | Emails, meeting notes | Duration of placement + 6 years |
-| Lesson recordings | Live session recordings | Reviewed against need; default deletion at end of academic year unless safeguarding/QA review requires longer retention |
-| Examination records | Coursework, candidate records, results | In line with awarding body requirements (typically 6 years) |
-| Staff records | Recruitment, contracts, supervision, training | Duration of employment + 6 years |
-| DBS check records | Date of check and certificate number only | Duration of employment; certificate not retained |
-| Safer recruitment records | Application forms, interview notes, references | 6 months for unsuccessful candidates; duration of employment + 6 years for successful candidates |
-| Financial records | Invoices, payments, payroll | 7 years (HMRC requirement) |
-| Governor records | Minutes, decisions, registers | Permanently (charity governance) |
-| Complaints records | Complaint correspondence and outcomes | 6 years from resolution |
-| IT system logs | Platform activity logs, audit logs | 12 months default; longer where required for safeguarding or security investigation |
-| Marketing consents | Newsletter opt-in records | Until withdrawal of consent + 2 years for evidence |
