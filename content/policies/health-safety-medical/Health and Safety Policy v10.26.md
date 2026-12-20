@@ -150,4 +150,4 @@ Accidents, Incidents and First Aid Policy; First Aid Training Policy; Risk Asses
 
 ## 13. Monitoring and review
 
-This policy is reviewed annually by the Health and Safety Lead and approved by the Proprietor, or sooner if the law, guidance or The Haven's activities change.
+This policy is reviewed annually by the Health and Safety Lead and approved by the Board of Trustees of Autistic Girls Network, or sooner if the law, guidance or The Haven's activities change.
