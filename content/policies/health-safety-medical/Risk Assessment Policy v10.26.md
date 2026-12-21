@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-10-01
 review_cycle: "annual"
 owner_role: "Health and Safety Lead"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "10.25"
     date: 2025-10-01
@@ -37,16 +37,26 @@ aliases:
   - "policies/health-safety-medical/Risk Assessment Policy v10.25"
 source_file: "Risk Assessment Policy v10.25.docx"
 ingested: 2026-04-29
-notes: "Version 10.26, annual renewal (was due 2026-10-01). Approved October 2026 (confirmed by the Proprietor 25 November 2026; exact approval date and approver still to be added to sign_off_record). Date and version update only: rolls the review date from October 2026 to October 2027. No change to the policy text. Previous version 10.25 archived. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Reviewed; no change to the text."
+notes: "Version 10.26, annual renewal (was due 2026-10-01). Approved October 2026 (confirmed by the Proprietor 25 November 2026; exact approval date and approver still to be added to sign_off_record). Date and version update only: rolls the review date from October 2026 to October 2027. No change to the policy text. Previous version 10.25 archived. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Reviewed; no change to the text."
 ---
-**Date:** December 2026  
-**Review Date:** October 2027  
-**Coordinator:** Head  
-**Nominated Governor:** the Health and Safety Governor  
-**Version:** v10.26
+**Version:** 10.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** October 2027  
+**Owner:** Health and Safety Lead  
+**Approved by:** Board of Trustees of Autistic Girls Network
 
 **Policy Statement and Purpose**  
 The Haven is committed to identifying, assessing, and mitigating risks across all aspects of our provision. Risk assessment is a statutory duty under the **Health and Safety at Work Act 1974**, the **Management of Health and Safety at Work Regulations 1999**, and **Keeping Children Safe in Education (2026)**. This policy provides the framework for risk management in The Haven’s online-first and hybrid learning environment.
+
+### Authorship and approval
+
+| Record                  | Details                                              |
+|-------------------------|------------------------------------------------------|
+| Author                  | Cathy Wassell, Proprietor and Health and Safety Lead |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network      |
+| Date approved           | December 2026                                        |
+
 
 ## 1. Scope
   - Applies to all areas of The Haven’s provision, including:

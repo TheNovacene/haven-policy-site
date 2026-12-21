@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-10-01
 review_cycle: "annual"
 owner_role: "Health and Safety Lead"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "10.25"
     date: 2025-10-01
@@ -45,13 +45,28 @@ related_policies:
   - "[[Online Safety Policy and Acceptable Use v10.26]]"
 source_file: "Health and Safety Policy v10.25.md"
 ingested: 2026-10-19
-notes: "Annual review (was due 2026-10-01). Changes: overall responsibility placed with the Proprietor as employer (was the Head/DSL); the Health and Safety Lead named consistently (previously also 'Health & Safety Coordinator'); legal framework expanded (MHSWR 1999, DSE Regulations, RIDDOR, First-Aid Regulations); new section on emergencies during live online sessions; DSE assessment for home workers; work-related stress; fire and venue safety for in-person events; outdated cross-reference numbers removed. Written to serve as the single 'health and safety policy' document for commissioners and Ofsted, with the detailed procedures in the related policies. Signed off by the Proprietor 20 October 2026. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Policy statement names the approving body and the Health and Safety Lead; section 4 names the source of competent health and safety advice."
+notes: "Annual review (was due 2026-10-01). Changes: overall responsibility placed with the Proprietor as employer (was the Head/DSL); the Health and Safety Lead named consistently (previously also 'Health & Safety Coordinator'); legal framework expanded (MHSWR 1999, DSE Regulations, RIDDOR, First-Aid Regulations); new section on emergencies during live online sessions; DSE assessment for home workers; work-related stress; fire and venue safety for in-person events; outdated cross-reference numbers removed. Written to serve as the single 'health and safety policy' document for commissioners and Ofsted, with the detailed procedures in the related policies. Signed off by the Proprietor 20 October 2026. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Policy statement names the approving body and the Health and Safety Lead; section 4 names the source of competent health and safety advice."
 ---
-**Date:** December 2026
-**Review Date:** October 2027
-**Coordinator:** the Health and Safety Lead
-**Nominated Governor:** the Health and Safety Governor
-**Version:** v10.26
+**Version:** 10.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** 01 October 2027  
+**Owner:** Health and Safety Lead  
+**Approved by:** Board of Trustees of Autistic Girls Network
+
+### Authorship and approval
+
+| Record                  | Details                                              |
+|-------------------------|------------------------------------------------------|
+| Author                  | Cathy Wassell, Proprietor and Health and Safety Lead |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network      |
+| Date approved           | December 2026.                                       |
+
+**Additions in this edition (December 2026):**
+
+- The policy statement names the approving body and the Health and Safety Lead.
+- Section 4 names the source of competent health and safety advice.
+
 
 ## 1. Policy statement
 
@@ -59,9 +74,11 @@ The Haven ensures, so far as is reasonably practicable, the health, safety and w
 
 It is The Haven's main health and safety policy. Detailed procedures are in the related policies listed in section 12.
 
-**Approved by:** Board of Trustees of Autistic Girls Network
+**Approved by:** the Board of Trustees of Autistic Girls Network
 
-**Health and Safety Lead:** the Proprietor
+**Health and Safety Lead:** Cathy Wassell, Proprietor
+
+**Date:** December 2026
 
 ## 2. Legal framework
 
@@ -89,7 +106,7 @@ This policy covers live online sessions, asynchronous learning, staff remote wor
 
 ### Competent health and safety advice
 
-The Haven's competent person under the Management of Health and Safety at Work Regulations 1999 is the Health and Safety Lead (a role held by the Proprietor), who holds the IOSH Managing Safely qualification. The Haven's risk profile is that of a wholly online provision whose staff work from home: there are no premises, vehicles, plant or hazardous substances.
+The Haven's competent person under the Management of Health and Safety at Work Regulations 1999 is the Health and Safety Lead, Cathy Wassell, Proprietor (cathy@autisticgirlsnetwork.org), who holds the IOSH Managing Safely qualification. The Haven's risk profile is that of a wholly online provision whose staff work from home: there are no premises, vehicles, plant or hazardous substances.
 
 Where a matter is outside the Health and Safety Lead's competence, for example an in-person event with unusual risks, advice is taken from a chartered health and safety practitioner and from Health and Safety Executive guidance before the activity goes ahead, and the advice is recorded with the risk assessment.
 

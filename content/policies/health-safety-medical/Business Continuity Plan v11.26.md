@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-11-01
 review_cycle: "annual"
 owner_role: "Head and Designated Safeguarding Lead"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "01.26"
     date: 2026-01-01
@@ -40,13 +40,14 @@ related_policies:
   - "[[Covid-19 Procedures and Arrangements v05.26]]"
 source_file: "The_Haven_Business_Continuity_Plan_v2_0_DRAFT_Nov_2026 (Google Doc)"
 ingested: 2026-11-10
-notes: "Wording correction 25 November 2026, at the Proprietor's request: the data protection role is titled Data Protection Officer consistently and is recorded as held by the Proprietor. No change to procedure; version unchanged. Earlier note: Full rewrite, November 2026, replacing v01.26. Drafted as v2.0 and published as v11.26 to match the site's version numbering, at the Proprietor's instruction. Moved from a two-scenario plan to an operational format with recovery objectives, a risk register, scenario responses, a systems register and a testing schedule, following feedback from a local authority framework evaluation. Postholder names in the source document replaced with role titles, in line with the Proprietor's decision of 16 August 2026 that the public site publishes roles, not names. Section 5.9 laid out as two bullets to match the other scenarios; wording unchanged. Approval confirmed by the Proprietor 10 November 2026. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: section 5.8a, infection prevention and control and public health incidents."
+notes: "Wording correction 25 November 2026, at the Proprietor's request: the data protection role is titled Data Protection Officer consistently and is recorded as held by the Proprietor. No change to procedure; version unchanged. Earlier note: Full rewrite, November 2026, replacing v01.26. Drafted as v2.0 and published as v11.26 to match the site's version numbering, at the Proprietor's instruction. Moved from a two-scenario plan to an operational format with recovery objectives, a risk register, scenario responses, a systems register and a testing schedule, following feedback from a local authority framework evaluation. Postholder names in the source document replaced with role titles, in line with the Proprietor's decision of 16 August 2026 that the public site publishes roles, not names. Section 5.9 laid out as two bullets to match the other scenarios; wording unchanged. Approval confirmed by the Proprietor 10 November 2026. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Added: section 5.8a, infection prevention and control and public health incidents."
 ---
-**Date:** December 2026  
-**Review Date:** November 2027 (six-monthly review by the Leadership Team; full review annually and after any activation)  
-**Coordinator:** the Head and Designated Safeguarding Lead  
-**Nominated Governor:** the Health and Safety Governor  
-**Version:** 11.26
+**Version:** 11.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** November 2027  
+**Owner:** Head and Designated Safeguarding Lead  
+**Approved by:** Board of Trustees of Autistic Girls Network
 
 The Haven is the specialist, non-profit online school of Autistic Girls Network, registered charity 1196655 (England and Wales) and SC054837 (Scotland).
 
@@ -57,9 +58,22 @@ The Haven is the specialist, non-profit online school of Autistic Girls Network,
 | Policy owner | Head and Designated Safeguarding Lead |
 | Accountable | Proprietor (Chief Executive Officer, Autistic Girls Network) |
 | Nominated Governor | Health and Safety Governor |
-| Date approved | November 2026 |
+| Date approved | December 2026 |
 | Next review | Six-monthly by the Leadership Team; full review annually and after any activation |
 | Related documents | Child Protection and Safeguarding Policy; Critical Incident Policy; Data Protection (UK GDPR), Confidentiality and Privacy Policy; Data Retention Policy and Data Breach Procedure; Information and Cyber Security Policy; Online Safety Policy and Acceptable Use; Online Learner Supervision Policy; Examinations Policy; Attendance and Engagement Policy; Communications Policy; Autistic Girls Network Business Continuity Plan v2.0 |
+
+### Authorship and approval
+
+| Record                  | Details                                            |
+|-------------------------|----------------------------------------------------|
+| Author                  | Kirsten Roy, Head and Designated Safeguarding Lead |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network    |
+| Date approved           | December 2026.                                     |
+
+**Additions in this edition (December 2026):**
+
+- Section 5.8a sets out infection prevention and control and public health incident arrangements.
+
 
 ## 1. Purpose and scope
 

@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-10-01
 review_cycle: "annual, and each September when Keeping Children Safe in Education is reissued"
 owner_role: "Head"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "10.25"
     date: 2025-10-01
@@ -39,13 +39,39 @@ related_policies:
   - "[[Referrals and Admissions Policy]]"
 source_file: "Children Missing from Education Policy v10.25.md (rebuilt)"
 ingested: 2026-10-27
-notes: "Rebuilt 27 October 2026 at the Proprietor's request (tender review). The previous version was a maintained-school template: it cited KCSIE 2025 and the 2022 attendance guidance, described admission-register duties that apply to registered schools, and had a review date of August 2026. This version states The Haven's actual position (not a DfE-registered school; no admission register in the statutory sense; duty is prompt reporting into the commissioning school or local authority), distinguishes community-based early help from targeted Family Help in line with KCSIE 2026 and Working Together 2026, cites the August 2024 attendance guidance, and adds Virtual School Heads for looked-after children. Review date rolled to October 2027. Signed-off status to be recorded on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Section 7 now states first day calling and the 10-day reporting requirement explicitly."
+notes: "Rebuilt 27 October 2026 at the Proprietor's request (tender review). The previous version was a maintained-school template: it cited KCSIE 2025 and the 2022 attendance guidance, described admission-register duties that apply to registered schools, and had a review date of August 2026. This version states The Haven's actual position (not a DfE-registered school; no admission register in the statutory sense; duty is prompt reporting into the commissioning school or local authority), distinguishes community-based early help from targeted Family Help in line with KCSIE 2026 and Working Together 2026, cites the August 2024 attendance guidance, and adds Virtual School Heads for looked-after children. Review date rolled to October 2027. Signed-off status to be recorded on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Section 7 now states first day calling and the 10-day reporting requirement explicitly."
 ---
-**Date:** December 2026  
-**Review Date:** October 2027, and each September when Keeping Children Safe in Education is reissued  
-**Coordinator:** the Head  
-**Nominated Governor:** the Safeguarding Governor  
-**Version:** 10.26
+**Version:** 10.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** 01 October 2027  
+**Owner:** Head  
+**Approved by:** Board of Trustees of Autistic Girls Network
+
+### Authorship and approval
+
+| Record                  | Details                                         |
+|-------------------------|-------------------------------------------------|
+| Author                  | Kirsten Roy, Head                               |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network |
+| Date approved           | December 2026.                                  |
+
+**Additions in this edition (December 2026):**
+
+- Section 7 now states the 10-day reporting requirement and first day calling explicitly.
+
+### Named safeguarding roles
+
+| Role                                                      | Postholder                | Contact                        |
+|-----------------------------------------------------------|---------------------------|--------------------------------|
+| Designated Safeguarding Lead (DSL) and Online Safety Lead | Kirsten Roy, Head         | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Tammy McChristie, SENCo   | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Claire Scargill, Educator | dsl@autisticgirlsnetwork.org   |
+| Safeguarding Governor                                     | Claire Farmer             | through the Proprietor         |
+| Proprietor                                                | Cathy Wassell             | cathy@autisticgirlsnetwork.org |
+
+The DSL mailbox is confidential and is monitored by the DSL and both deputies throughout school hours. Telephone numbers for the DSL team are given to staff, families and commissioners at induction and at the start of each placement.
+
 
 ## 1. Purpose and statement of intent
 

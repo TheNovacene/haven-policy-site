@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-04-29
 review_cycle: "annual"
 owner_role: "Designated Safeguarding Lead"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "01.26"
     date: 2026-01-01
@@ -51,13 +51,41 @@ related_policies:
   - "[[Navigating the Digital Age of Consent_ A Guide for Parents at The Haven v10.25]]"
 source_file: "Online Safety & Acceptable Use v01.26.md (08.26 content)"
 ingested: 2026-10-27
-notes: "Version 10.26, 27 October 2026, at the Proprietor's request (tender review). Housekeeping: the file (and so the URL) said v01.26 while the page said v08.26; filename, header and version now match. Working Together citation updated from 2023 to 2026. No other change to the text of the 08.26 KCSIE 2026 review, which this version supersedes as that review was never formally signed off. Next review date unchanged. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: 4.2a Online Safety Lead; remote session safeguards (section 5); 9.1a four areas of online risk."
+notes: "Version 10.26, 27 October 2026, at the Proprietor's request (tender review). Housekeeping: the file (and so the URL) said v01.26 while the page said v08.26; filename, header and version now match. Working Together citation updated from 2023 to 2026. No other change to the text of the 08.26 KCSIE 2026 review, which this version supersedes as that review was never formally signed off. Next review date unchanged. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Added: 4.2a Online Safety Lead; remote session safeguards (section 5); 9.1a four areas of online risk."
 ---
-**Date:** December 2026  
-**Review Date:** April 2027 (or sooner if statutory guidance changes)  
-**Policy Owner:** Designated Safeguarding Lead (DSL)  
-**Nominated Governor:** Safeguarding Governor  
-**Version:** 10.26
+**Version:** 10.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** April 2027  
+**Owner:** Designated Safeguarding Lead  
+**Approved by:** Board of Trustees of Autistic Girls Network
+
+### Authorship and approval
+
+| Record                  | Details                                            |
+|-------------------------|----------------------------------------------------|
+| Author                  | Kirsten Roy, Head and Designated Safeguarding Lead |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network    |
+| Date approved           | December 2026.                                     |
+
+**Additions in this edition (December 2026):**
+
+- Section 4.2a names the Online Safety Lead, with role, responsibilities and contact details.
+- Section 5 sets out the additional safeguards for remote sessions.
+- Section 9.1a sets out the four areas of online risk (content, contact, conduct, commerce) and safety outside provision.
+
+### Named safeguarding roles
+
+| Role                                                      | Postholder                | Contact                        |
+|-----------------------------------------------------------|---------------------------|--------------------------------|
+| Designated Safeguarding Lead (DSL) and Online Safety Lead | Kirsten Roy, Head         | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Tammy McChristie, SENCo   | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Claire Scargill, Educator | dsl@autisticgirlsnetwork.org   |
+| Safeguarding Governor                                     | Claire Farmer             | through the Proprietor         |
+| Proprietor                                                | Cathy Wassell             | cathy@autisticgirlsnetwork.org |
+
+The DSL mailbox is confidential and is monitored by the DSL and both deputies throughout school hours. Telephone numbers for the DSL team are given to staff, families and commissioners at induction and at the start of each placement.
+
 
 ## 1. Policy Statement and Purpose
 The Haven is committed to ensuring that children and young people are kept safe when accessing education online. As a primarily online and hybrid provision, digital safety is integral to our safeguarding culture and practice.
@@ -269,7 +297,7 @@ The DSL:
 
 ### 4.2a Online Safety Lead
 
-**Identity:** the Online Safety Lead is the Designated Safeguarding Lead, a role held by the Head. In the DSL's absence the Deputy DSLs (the SENCo and an Educator) act. Current postholders' names are shared with staff, families and commissioners at induction.
+**Identity:** the Online Safety Lead is the Designated Safeguarding Lead, Kirsten Roy, Head. In her absence the Deputy DSLs, Tammy McChristie (SENCo) and Claire Scargill (Educator), act.
 
 **Contact:** dsl@autisticgirlsnetwork.org, monitored throughout school hours.
 

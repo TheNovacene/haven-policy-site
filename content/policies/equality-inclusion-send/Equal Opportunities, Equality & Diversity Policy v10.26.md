@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-10-01
 review_cycle: "annual"
 owner_role: "Headteacher"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "10.25"
     date: 2025-10-01
@@ -45,13 +45,23 @@ aliases:
   - "policies/equality-inclusion-send/Equal Opportunities, Equality & Diversity Policy v10.25"
 source_file: "Equal Opportunities, Equality & Diversity Policy v10.25.docx"
 ingested: 2026-04-29
-notes: "Addition 25 November 2026, at the Proprietor's request: new section naming the nine protected characteristics in the Equality Act 2010, matching the Anti-Bullying and RSHE policies. The digital controls table no longer claims automated safety filters, as The Haven has no automated alerting (consistent with the Child Protection and Safeguarding, Online Safety and Prevent Duty policies). Version unchanged. Earlier note: Version 10.26, annual renewal. Approved October 2026 (confirmed by the Proprietor 25 November 2026; exact approval date and approver still to be added to sign_off_record). Date and version update only: rolls the review date from October 2026 to October 2027. No change to the policy text. Previous version 10.25 archived. Earlier note: KCSIE citation-currency check 26 August 2026: this policy cites the 2026 edition but was last substantively reviewed on 2026-04-29, before KCSIE 2026 was published on 7 July 2026. The citation has not been altered; the substantive review against KCSIE 2026 is outstanding and is scheduled for the next review date. Recorded so the gap is visible rather than implied. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Reviewed; no change to the text."
+notes: "Addition 25 November 2026, at the Proprietor's request: new section naming the nine protected characteristics in the Equality Act 2010, matching the Anti-Bullying and RSHE policies. The digital controls table no longer claims automated safety filters, as The Haven has no automated alerting (consistent with the Child Protection and Safeguarding, Online Safety and Prevent Duty policies). Version unchanged. Earlier note: Version 10.26, annual renewal. Approved October 2026 (confirmed by the Proprietor 25 November 2026; exact approval date and approver still to be added to sign_off_record). Date and version update only: rolls the review date from October 2026 to October 2027. No change to the policy text. Previous version 10.25 archived. Earlier note: KCSIE citation-currency check 26 August 2026: this policy cites the 2026 edition but was last substantively reviewed on 2026-04-29, before KCSIE 2026 was published on 7 July 2026. The citation has not been altered; the substantive review against KCSIE 2026 is outstanding and is scheduled for the next review date. Recorded so the gap is visible rather than implied. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Reviewed; no change to the text."
 ---
-**Date:** December 2026  
-**Review Date:** October 2027  
-**Coordinator:** the Head  
-**Nominated Governor:** the Co-Chair of Governors  
-**Version:** v10.26
+**Version:** 10.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** October 2027  
+**Owner:** Headteacher  
+**Approved by:** Board of Trustees of Autistic Girls Network
+
+### Authorship and approval
+
+| Record                  | Details                                         |
+|-------------------------|-------------------------------------------------|
+| Author                  | Kirsten Roy, Head                               |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network |
+| Date approved           | December 2026                                   |
+
 
 ## Policy Statement and Purpose 
 

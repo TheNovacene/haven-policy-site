@@ -9,7 +9,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-05-21
 review_cycle: "annual"
 owner_role: "Data Protection Officer"
-approver_role: "Proprietor + Governing Body"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "05.26"
     date: 2026-04-29
@@ -36,6 +36,20 @@ notes: "Amended 20 December 2026: a commissioner's contractual retention period 
 > [!info]
 > **Status:** live (signed off 29 April 2026) · **Version:** 05.26 · **Last reviewed:** 2026-12-20 · **Next review:** 2027-05-21
 > **Owner:** Data Protection Officer · **Approved by:** Board of Trustees of Autistic Girls Network
+
+### Authorship and approval
+
+| Record                  | Details                                               |
+|-------------------------|-------------------------------------------------------|
+| Author                  | Cathy Wassell, Proprietor and Data Protection Officer |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network       |
+| Date approved           | December 2026                                         |
+
+**Additions in this edition (December 2026):**
+
+- Section 3 states that a commissioner's contractual retention period applies where it is longer than this schedule.
+- Section 4 adds commissioned placement records, including retention until 75 years from the child's date of birth where a commissioner requires it, and how those records are archived.
+
 
 ## Part A: Data Retention Policy
 

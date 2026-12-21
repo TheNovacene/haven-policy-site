@@ -1,5 +1,5 @@
 {
-  "_comment": "Haven role holders. DECISION 2026-08-16 (Proprietor): the public site publishes ROLES, not names — role placeholders substitute to role titles. Actual postholder names are recorded privately in vault _meta/role-holders.md only.",
+  "_comment": "Haven role holders. DECISION 2026-08-16 (Proprietor): the public site publishes ROLES, not names — role placeholders substitute to role titles. Actual postholder names are recorded privately in vault _meta/role-holders.md only. UPDATE 2026-12-21 (Proprietor): the thirteen policies issued in the December 2026 edition name their postholders on the public site, so that the published policy and the issued edition are the same document. Placeholders elsewhere still substitute to role titles.",
   "_target": "haven",
   "_last_updated": "2026-08-26",
   "roles": {

@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-04-29
 review_cycle: "annual, and each September when Keeping Children Safe in Education is reissued"
 owner_role: "Designated Safeguarding Lead"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "01.26"
     date: 2026-01-01
@@ -51,14 +51,36 @@ related_policies:
   - "[[Whistleblowing Policy v10.26]]"
 source_file: "Safer Recruitment and Use of Volunteers Policy v01.26.md (08.26 content)"
 ingested: 2026-10-20
-notes: "Out-of-cycle update, 20 October 2026, at the Proprietor's request. Main change: the Crime and Policing Act 2026 removed the 'supervision exemption' from regulated activity with effect from 1 September 2026 (Safeguarding Vulnerable Groups Act 2006, Schedule 4). Volunteers who teach, train, instruct, care for or supervise learners frequently, on more than three days in any 30-day period, or overnight, are now in regulated activity whether or not they are supervised, and need an enhanced DBS check with children's barred list information. Paid staff were already in regulated activity and are unaffected. Also: new section 7 on volunteers and the audit of existing volunteers; peer exemption noted for learners helping other learners under staff direction; agency staff may no longer start 'supervised' before checks are confirmed; Part one of KCSIE read in full (the condensed Annex A was withdrawn in KCSIE 2026); those who run recruitment read Part three; Working Together updated to 2026; formatting artefacts from the docx conversion removed; title no longer starts with 'The Haven –'. Act cited at edition level; no section numbers claimed. The 08.26 KCSIE review of the previous version was never signed off, so this version supersedes it. Signed off by the Proprietor 21 October 2026. Amended 27 October 2026 at the Proprietor's request (tender review), version number unchanged: new section 8A on self-employed and freelance educators (KCSIE 2026 Part three: either obtain the DBS check or see the certificate and confirm it is at the required level); new section 13 on the duty to refer to the DBS and the TRA, stating that it applies equally to volunteers in regulated activity as the rewritten 2026 duty-to-refer section makes explicit; DfE 'Check a teacher's record' named as the service for prohibition and section 128 checks in place of the former TRA Employer Access service. The Proprietor's review cited paragraphs 372 and 428 to 431 of KCSIE 2026; the body cites Part three by section rather than by paragraph number. Amendment to be confirmed by the Proprietor on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Reviewed; no change to the text."
+notes: "Out-of-cycle update, 20 October 2026, at the Proprietor's request. Main change: the Crime and Policing Act 2026 removed the 'supervision exemption' from regulated activity with effect from 1 September 2026 (Safeguarding Vulnerable Groups Act 2006, Schedule 4). Volunteers who teach, train, instruct, care for or supervise learners frequently, on more than three days in any 30-day period, or overnight, are now in regulated activity whether or not they are supervised, and need an enhanced DBS check with children's barred list information. Paid staff were already in regulated activity and are unaffected. Also: new section 7 on volunteers and the audit of existing volunteers; peer exemption noted for learners helping other learners under staff direction; agency staff may no longer start 'supervised' before checks are confirmed; Part one of KCSIE read in full (the condensed Annex A was withdrawn in KCSIE 2026); those who run recruitment read Part three; Working Together updated to 2026; formatting artefacts from the docx conversion removed; title no longer starts with 'The Haven –'. Act cited at edition level; no section numbers claimed. The 08.26 KCSIE review of the previous version was never signed off, so this version supersedes it. Signed off by the Proprietor 21 October 2026. Amended 27 October 2026 at the Proprietor's request (tender review), version number unchanged: new section 8A on self-employed and freelance educators (KCSIE 2026 Part three: either obtain the DBS check or see the certificate and confirm it is at the required level); new section 13 on the duty to refer to the DBS and the TRA, stating that it applies equally to volunteers in regulated activity as the rewritten 2026 duty-to-refer section makes explicit; DfE 'Check a teacher's record' named as the service for prohibition and section 128 checks in place of the former TRA Employer Access service. The Proprietor's review cited paragraphs 372 and 428 to 431 of KCSIE 2026; the body cites Part three by section rather than by paragraph number. Amendment to be confirmed by the Proprietor on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Reviewed; no change to the text."
 ---
 
-**Date:** December 2026
-**Review Date:** April 2027, and each September when Keeping Children Safe in Education is reissued
-**Coordinator:** the Head
-**Nominated Governor:** the Safeguarding Governor
-**Version:** 10.26
+**Version:** 10.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** April 2027  
+**Owner:** Designated Safeguarding Lead  
+**Approved by:** Board of Trustees of Autistic Girls Network
+
+### Authorship and approval
+
+| Record                  | Details                                            |
+|-------------------------|----------------------------------------------------|
+| Author                  | Kirsten Roy, Head and Designated Safeguarding Lead |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network    |
+| Date approved           | December 2026                                      |
+
+### Named safeguarding roles
+
+| Role                                                      | Postholder                | Contact                        |
+|-----------------------------------------------------------|---------------------------|--------------------------------|
+| Designated Safeguarding Lead (DSL) and Online Safety Lead | Kirsten Roy, Head         | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Tammy McChristie, SENCo   | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Claire Scargill, Educator | dsl@autisticgirlsnetwork.org   |
+| Safeguarding Governor                                     | Claire Farmer             | through the Proprietor         |
+| Proprietor                                                | Cathy Wassell             | cathy@autisticgirlsnetwork.org |
+
+The DSL mailbox is confidential and is monitored by the DSL and both deputies throughout school hours. Telephone numbers for the DSL team are given to staff, families and commissioners at induction and at the start of each placement.
+
 
 ## 1. Policy statement and purpose
 

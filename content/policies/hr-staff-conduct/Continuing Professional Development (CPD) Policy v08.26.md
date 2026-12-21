@@ -9,7 +9,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-08-16
 review_cycle: "annual"
 owner_role: "Head"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "08.26"
     date: 2026-08-16
@@ -32,13 +32,26 @@ related_policies:
   - "[[Teaching & Learning Policy (2025/26)]]"
 source_file: ""
 ingested: 2026-08-16
-notes: "Placed in hr-staff-conduct alongside the staff-development family (Staff Induction lives here). Could also fit curriculum-teaching-quality as a teaching-quality matter — HR wins because the policy is primarily about staff entitlement and obligation, and the placement principle is staff-focused policies go to HR. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: section 8a, supervision arrangements and records."
+notes: "Placed in hr-staff-conduct alongside the staff-development family (Staff Induction lives here). Could also fit curriculum-teaching-quality as a teaching-quality matter — HR wins because the policy is primarily about staff entitlement and obligation, and the placement principle is staff-focused policies go to HR. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Added: section 8a, supervision arrangements and records."
 ---
 # Continuing Professional Development (CPD) Policy
 
 > [!info]
 > **Status:** live (approved by the Board of Trustees, December 2026) · **Version:** 08.26 · **Last reviewed:** 2026-12-20 · **Next review:** 2027-08-16
 > **Owner:** Head · **Approved by:** Board of Trustees of Autistic Girls Network
+
+### Authorship and approval
+
+| Record                  | Details                                         |
+|-------------------------|-------------------------------------------------|
+| Author                  | Kirsten Roy, Head                               |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network |
+| Date approved           | December 2026.                                  |
+
+**Additions in this edition (December 2026):**
+
+- Section 8a sets out supervision arrangements and the records kept of supervision.
+
 
 ## 1. Purpose
 

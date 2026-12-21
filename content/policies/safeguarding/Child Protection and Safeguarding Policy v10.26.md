@@ -8,7 +8,7 @@ last_reviewed: 2026-12-20
 next_review: 2027-04-29
 review_cycle: "annual, and each September when KCSIE is reissued"
 owner_role: "Designated Safeguarding Lead"
-approver_role: "Proprietor"
+approver_role: "Board of Trustees of Autistic Girls Network"
 sign_off_record:
   - version: "01.26"
     date: 2026-01-01
@@ -64,22 +64,45 @@ related_policies:
   - "[[Accidents, Incidents and First Aid Policy v04.26]]"
 source_file: "Child Protection and Safeguarding Policy v01.26.docx"
 ingested: 2026-04-29
-notes: "Revised 20 and 22 October 2026 at the Proprietor's request, from the Google Doc 'Child Protection and Safeguarding Policy v10.26 REVISED 22 Oct 2026'. 20 October: reviewed against KCSIE 2026 (final edition, in force 1 September 2026) and the DfE Online Education Standards; Annex A (condensed Part one) withdrawn so all staff read Part one in full and annexes cited by title and new letter; safer recruitment updated for the Crime and Policing Act 2026; dsl@ mailbox for all DSL routes; new sections on mental health, young carers, prejudice-based harm, reduced timetables, serious violence, modern slavery, transfer of CP files and informing parents; child-on-child abuse rewritten; Family Help terminology; external reporting routes; admission and attendance registers; Scotland and Wales. 22 October: gap check against KCSIE 2026 and the Online Education Standards. Added Prevent, the FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure including concerns about the Head or Proprietor; DBS and TRA referrals; mobile phones; time and resources for the DSL and Deputy; confirmation of receipt for file transfers; register notifications; Appendix B (national contacts); version history table. Settled: children questioning their gender; lesson recordings kept for one year; Monmouthshire entry. Published body is the approved Doc converted to vault markdown with no wording changes; the sign-off table (which named the DSL) is replaced by this record, per the roles-not-names rule. Signed by the DSL 22 October 2026 and confirmed as approved by the Proprietor on 22 October 2026 via the Systems Architect; the Proprietor and Safeguarding Governor signature rows in the Doc were blank at publication. Practice still to put in place per the Head's earlier comments: CP file transfers and the learner safeguarding induction. Amended 27 October 2026 at the Proprietor's request (tender review), version number unchanged: new section on children with medical conditions including allergies (KCSIE 2026 paragraph 252); concern-about-the-Head route aligned with the Managing Allegations Against Staff Policy (Co-Chair of Governors as case manager). Amendment to be confirmed by the DSL and Proprietor on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Published with roles, not names, in line with the Proprietor's decision of 16 August 2026. Added: safeguarding adults at risk; deepfakes."
+notes: "Revised 20 and 22 October 2026 at the Proprietor's request, from the Google Doc 'Child Protection and Safeguarding Policy v10.26 REVISED 22 Oct 2026'. 20 October: reviewed against KCSIE 2026 (final edition, in force 1 September 2026) and the DfE Online Education Standards; Annex A (condensed Part one) withdrawn so all staff read Part one in full and annexes cited by title and new letter; safer recruitment updated for the Crime and Policing Act 2026; dsl@ mailbox for all DSL routes; new sections on mental health, young carers, prejudice-based harm, reduced timetables, serious violence, modern slavery, transfer of CP files and informing parents; child-on-child abuse rewritten; Family Help terminology; external reporting routes; admission and attendance registers; Scotland and Wales. 22 October: gap check against KCSIE 2026 and the Online Education Standards. Added Prevent, the FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure including concerns about the Head or Proprietor; DBS and TRA referrals; mobile phones; time and resources for the DSL and Deputy; confirmation of receipt for file transfers; register notifications; Appendix B (national contacts); version history table. Settled: children questioning their gender; lesson recordings kept for one year; Monmouthshire entry. Published body is the approved Doc converted to vault markdown with no wording changes; the sign-off table (which named the DSL) is replaced by this record, per the roles-not-names rule. Signed by the DSL 22 October 2026 and confirmed as approved by the Proprietor on 22 October 2026 via the Systems Architect; the Proprietor and Safeguarding Governor signature rows in the Doc were blank at publication. Practice still to put in place per the Head's earlier comments: CP file transfers and the learner safeguarding induction. Amended 27 October 2026 at the Proprietor's request (tender review), version number unchanged: new section on children with medical conditions including allergies (KCSIE 2026 paragraph 252); concern-about-the-Head route aligned with the Managing Allegations Against Staff Policy (Co-Chair of Governors as case manager). Amendment to be confirmed by the DSL and Proprietor on publication. December 2026 edition (tender review), approved by the Board of Trustees of Autistic Girls Network. Postholders are named on the public site from 21 December 2026, by decision of the Proprietor, so that the published policy and the issued edition are the same document. Added: safeguarding adults at risk; deepfakes."
 ---
-**Approved Date:** April 2026 (content revised August, October and December 2026; see version history)
+**Version:** 10.26  
+**Status:** live  
+**Last reviewed:** December 2026  
+**Next review:** 29 April 2027  
+**Owner:** Designated Safeguarding Lead  
+**Approved by:** Board of Trustees of Autistic Girls Network
 
-**Review Date:** April 2027, and in any event each September when Keeping Children Safe in Education is reissued
+### Authorship and approval
 
-**Coordinator:** the Designated Safeguarding Lead
+| Record                  | Details                                            |
+|-------------------------|----------------------------------------------------|
+| Author                  | Kirsten Roy, Head and Designated Safeguarding Lead |
+| Approved by (signatory) | The Board of Trustees of Autistic Girls Network    |
+| Date approved           | December 2026.                                     |
 
-**Nominated Governor:** the Safeguarding Governor
+**Additions in this edition (December 2026):**
 
-**Version:** 10.26
+- The DSL and Deputy DSLs are named, with contact details.
+- New section: Safeguarding adults at risk (Care Act 2014), covering a learner who turns 18 during a placement and an adult at risk seen or heard during a session.
+- Deepfakes are named explicitly in the online safety section.
+
+### Named safeguarding roles
+
+| Role                                                      | Postholder                | Contact                        |
+|-----------------------------------------------------------|---------------------------|--------------------------------|
+| Designated Safeguarding Lead (DSL) and Online Safety Lead | Kirsten Roy, Head         | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Tammy McChristie, SENCo   | dsl@autisticgirlsnetwork.org   |
+| Deputy Designated Safeguarding Lead                       | Claire Scargill, Educator | dsl@autisticgirlsnetwork.org   |
+| Safeguarding Governor                                     | Claire Farmer             | through the Proprietor         |
+| Proprietor                                                | Cathy Wassell             | cathy@autisticgirlsnetwork.org |
+
+The DSL mailbox is confidential and is monitored by the DSL and both deputies throughout school hours. Telephone numbers for the DSL team are given to staff, families and commissioners at induction and at the start of each placement.
+
 
 ### Version history
 
-**Version:** Date | Summary of changes
-
+| Version | Date | Summary of changes |
 | :---- | :---- | :---- |
 | 10.26 | April 2026 | Policy approved. |
 | 10.26 | August 2026 | Content revised. |
@@ -87,7 +110,6 @@ notes: "Revised 20 and 22 October 2026 at the Proprietor's request, from the Goo
 | 10.26 | 27 October 2026 | New section on children with medical conditions, including allergies, reflecting KCSIE 2026 (paragraph 252). |
 | 10.26 | 22 October 2026 | Gap check against KCSIE 2026 and the Online Education Standards. Added details: Prevent, FGM reporting duty, forced marriage and honour-based abuse, children missing education, looked-after and previously looked-after children, private fostering, children with a family member in custody; allegations and low-level concerns procedure; mobile phones. |
 | 10.26 | 20 November 2026 | Appendix A: local contacts and referral routes added, Services to Home Educators, Transitional Education Service. |
-| 10.26 | December 2026 | New section on safeguarding adults at risk (Care Act 2014), covering a learner who turns 18 during a placement and an adult at risk seen or heard during a session, with matching staff training. Deepfakes named explicitly in the online safety section. Approved by the Board of Trustees of Autistic Girls Network. |
 
 ## Statement of Intent
 
@@ -107,7 +129,7 @@ This policy ensures:
 
 - A culture of openness, vigilance, and early intervention is fostered.
 
-The Designated Safeguarding Lead (DSL) role is held by the Head; the Deputy DSL (DDSL) roles are held by the SENCo and an Educator. Current postholders’ contact details are shared with staff and families at induction, and the DSL team is always reachable at dsl@autisticgirlsnetwork.org. They are available during core operating hours.
+The Designated Safeguarding Lead (DSL) is the Head, Kirsten Roy. The Deputy DSLs (DDSLs) are the SENCo, Tammy McChristie, and an Educator, Claire Scargill. Current postholders’ contact details are shared with staff and families at induction, and the DSL team is always reachable at dsl@autisticgirlsnetwork.org. They are available during core operating hours.
 
 ### Clarification on Digital Environments and Application
 
@@ -619,8 +641,6 @@ Staff must comply with the [[Lone Working Policy v10.26]], including venue risk 
 ## Who the Designated Safeguarding Lead is, and how to reach them
 
 This published policy names the **role**, not the individual. The names and contact details of the current Designated Safeguarding Lead and Deputy Designated Safeguarding Lead are displayed prominently in TutorCruncher, where learners, families, staff and commissioning partners see them on signing in. They are also given at learner and family induction, in staff induction and training, and to commissioners in contracting. The DSL team can always be reached at dsl@autisticgirlsnetwork.org.
-
-The role is named rather than the person on the public site because publishing an individual’s name on an open website makes it searchable against them personally. This is a deliberate decision of the Proprietor, not an omission, and it does not affect anyone’s ability to find out who to contact.
 
 ## Filtering and monitoring (leadership oversight)
 
