@@ -269,7 +269,7 @@ The DSL:
 
 ### 4.2a Online Safety Lead
 
-**Identity:** the Online Safety Lead is the Designated Safeguarding Lead, a role held by the Head. In the DSL's absence the Deputy DSLs (the SENCo and the Operations Lead) act. Current postholders' names are shared with staff, families and commissioners at induction.
+**Identity:** the Online Safety Lead is the Designated Safeguarding Lead, a role held by the Head. In the DSL's absence the Deputy DSLs (the SENCo and an Educator) act. Current postholders' names are shared with staff, families and commissioners at induction.
 
 **Contact:** dsl@autisticgirlsnetwork.org, monitored throughout school hours.
 

@@ -107,7 +107,7 @@ This policy ensures:
 
 - A culture of openness, vigilance, and early intervention is fostered.
 
-The Designated Safeguarding Lead (DSL) role is held by the Head; the Deputy DSL (DDSL) roles are held by the SENCo and the Operations Lead. Current postholders’ contact details are shared with staff and families at induction, and the DSL team is always reachable at dsl@autisticgirlsnetwork.org. They are available during core operating hours.
+The Designated Safeguarding Lead (DSL) role is held by the Head; the Deputy DSL (DDSL) roles are held by the SENCo and an Educator. Current postholders’ contact details are shared with staff and families at induction, and the DSL team is always reachable at dsl@autisticgirlsnetwork.org. They are available during core operating hours.
 
 ### Clarification on Digital Environments and Application
 
